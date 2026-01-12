@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Python: módulo chat.signals</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="chat.html" class="white">chat</a>.signals</strong></td>
+<td class="extra"><a href=".">índice</a><br><a href="file:c%3A%5Cusers%5Csolel%5Conedrive%5Cescritorio%5Capirestinnpets%5Cchat%5Csignals.py">c:\users\solel\onedrive\escritorio\apirestinnpets\chat\signals.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Funciones</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-create_chat_room"><strong>create_chat_room</strong></a>(sender, instance, created, **kwargs)</dt><dd><span class="code">Función&nbsp;receptora&nbsp;(Receiver).<br>
+Escucha&nbsp;la&nbsp;señal&nbsp;`post_save`&nbsp;del&nbsp;modelo&nbsp;Booking.<br>
+<br>
+1.&nbsp;Se&nbsp;ejecuta&nbsp;automáticamente&nbsp;cada&nbsp;vez&nbsp;que&nbsp;se&nbsp;guarda&nbsp;una&nbsp;Reserva.<br>
+2.&nbsp;Si&nbsp;la&nbsp;reserva&nbsp;es&nbsp;nueva&nbsp;(`created=True`),&nbsp;crea&nbsp;una&nbsp;<strong>Sala&nbsp;de&nbsp;Chat</strong>&nbsp;vinculando&nbsp;al&nbsp;Dueño&nbsp;y&nbsp;al&nbsp;Proveedor.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Datos y Variables</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>post_save</strong> = &lt;django.db.models.signals.ModelSignal object&gt;<br>
+<span class="grey"># Señal integrada de Django que se dispara justo después de que un modelo guarda datos en la BD.</span></td></tr></table>
+</body></html>

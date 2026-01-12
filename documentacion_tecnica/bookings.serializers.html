@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Python: módulo bookings.serializers</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="bookings.html" class="white">bookings</a>.serializers</strong></td>
+<td class="extra"><a href=".">índice</a><br><a href="file:c%3A%5Cusers%5Csolel%5Conedrive%5Cescritorio%5Capirestinnpets%5Cbookings%5Cserializers.py">c:\users\solel\onedrive\escritorio\apirestinnpets\bookings\serializers.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Módulos</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="rest_framework.serializers.html">rest_framework.serializers</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Clases</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>(<a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="bookings.serializers.html#BookingSerializer">BookingSerializer</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="BookingSerializer">clase <strong>BookingSerializer</strong></a>(<a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#BookingSerializer">BookingSerializer</a>(*args,&nbsp;**kwargs)<br>
+&nbsp;<br>
+<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Orden de resolución de métodos:</dt>
+<dd><a href="bookings.serializers.html#BookingSerializer">BookingSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a></dd>
+<dd><a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a></dd>
+<dd><a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Datos y otros atributos definidos aquí:<br>
+<dl><dt><strong>Meta</strong> = &lt;class 'bookings.serializers.BookingSerializer.Meta'&gt;</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><a name="BookingSerializer-build_field"><strong>build_field</strong></a>(self, field_name, info, model_class, nested_depth)</dt><dd><span class="code">Retorna&nbsp;una&nbsp;tupla&nbsp;de&nbsp;dos&nbsp;elementos&nbsp;(clase,&nbsp;kwargs)&nbsp;para&nbsp;construir&nbsp;un&nbsp;campo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-build_nested_field"><strong>build_nested_field</strong></a>(self, field_name, relation_info, nested_depth)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;anidados&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-build_property_field"><strong>build_property_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;para&nbsp;métodos&nbsp;y&nbsp;propiedades&nbsp;del&nbsp;modelo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-build_relational_field"><strong>build_relational_field</strong></a>(self, field_name, relation_info)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-build_standard_field"><strong>build_standard_field</strong></a>(self, field_name, model_field)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;de&nbsp;modelo&nbsp;regulares.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-build_unknown_field"><strong>build_unknown_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Lanza&nbsp;un&nbsp;error&nbsp;si&nbsp;hay&nbsp;campos&nbsp;desconocidos.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-build_url_field"><strong>build_url_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;que&nbsp;representa&nbsp;la&nbsp;propia&nbsp;URL&nbsp;del&nbsp;objeto.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-create"><strong>create</strong></a>(self, validated_data)</dt><dd><span class="code">Método&nbsp;estándar&nbsp;para&nbsp;crear&nbsp;instancias.<br>
+Tenemos&nbsp;comprobaciones&nbsp;extra&nbsp;aquí&nbsp;para&nbsp;mensajes&nbsp;de&nbsp;error,&nbsp;pero&nbsp;esencialmente&nbsp;hace:<br>
+&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;ExampleModel.objects.<a href="#BookingSerializer-create">create</a>(**validated_data)</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_default_field_names"><strong>get_default_field_names</strong></a>(self, declared_fields, model_info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;de&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;por&nbsp;defecto&nbsp;si&nbsp;`Meta.fields`<br>
+no&nbsp;está&nbsp;especificado.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_extra_kwargs"><strong>get_extra_kwargs</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;un&nbsp;diccionario&nbsp;mapeando&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;a&nbsp;argumentos<br>
+clave&nbsp;adicionales.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_field_names"><strong>get_field_names</strong></a>(self, declared_fields, info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;de&nbsp;todos&nbsp;los&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;que&nbsp;deben&nbsp;crearse<br>
+al&nbsp;instanciar&nbsp;este&nbsp;serializador.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_fields"><strong>get_fields</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;diccionario&nbsp;de&nbsp;nombre_campo&nbsp;-&gt;&nbsp;instancia_campo&nbsp;que&nbsp;se<br>
+usará&nbsp;para&nbsp;`self.fields`.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_unique_for_date_validators"><strong>get_unique_for_date_validators</strong></a>(self)</dt><dd><span class="code">Determina&nbsp;el&nbsp;conjunto&nbsp;de&nbsp;validadores&nbsp;por&nbsp;defecto&nbsp;para&nbsp;restricciones&nbsp;de&nbsp;fecha:<br>
+&nbsp;<br>
+*&nbsp;unique_for_date<br>
+*&nbsp;unique_for_month<br>
+*&nbsp;unique_for_year</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_unique_together_constraints"><strong>get_unique_together_constraints</strong></a>(self, model)</dt><dd><span class="code">Retorna&nbsp;un&nbsp;iterador&nbsp;de&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_unique_together_validators"><strong>get_unique_together_validators</strong></a>(self)</dt><dd><span class="code">Determina&nbsp;un&nbsp;conjunto&nbsp;de&nbsp;validadores&nbsp;por&nbsp;defecto&nbsp;para&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_uniqueness_extra_kwargs"><strong>get_uniqueness_extra_kwargs</strong></a>(self, field_names, declared_fields, extra_kwargs)</dt><dd><span class="code">Retorna&nbsp;opciones&nbsp;de&nbsp;campo&nbsp;adicionales&nbsp;necesarias&nbsp;como&nbsp;resultado&nbsp;de<br>
+restricciones&nbsp;de&nbsp;unicidad&nbsp;en&nbsp;el&nbsp;modelo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_validators"><strong>get_validators</strong></a>(self)</dt><dd><span class="code">Determina&nbsp;el&nbsp;conjunto&nbsp;de&nbsp;validadores&nbsp;a&nbsp;usar&nbsp;al&nbsp;instanciar.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-include_extra_kwargs"><strong>include_extra_kwargs</strong></a>(self, kwargs, extra_kwargs)</dt><dd><span class="code">Incluye&nbsp;cualquier&nbsp;'extra_kwargs'&nbsp;que&nbsp;se&nbsp;haya&nbsp;incluido&nbsp;para&nbsp;este&nbsp;campo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-update"><strong>update</strong></a>(self, instance, validated_data)</dt></dl>
+
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><strong>serializer_choice_field</strong> = &lt;class 'rest_framework.fields.ChoiceField'&gt;</dl>
+
+<dl><dt><strong>serializer_field_mapping</strong> = {&lt;class 'django.db.models.fields.AutoField'&gt;: &lt;class 'rest_framework.fields.IntegerField'&gt;, &lt;class 'django.db.models.fields.BigIntegerField'&gt;: &lt;class 'rest_framework.fields.IntegerField'&gt;, &lt;class 'django.db.models.fields.BooleanField'&gt;: &lt;class 'rest_framework.fields.BooleanField'&gt;, &lt;class 'django.db.models.fields.CharField'&gt;: &lt;class 'rest_framework.fields.CharField'&gt;, &lt;class 'django.db.models.fields.CommaSeparatedIntegerField'&gt;: &lt;class 'rest_framework.fields.CharField'&gt;, &lt;class 'django.db.models.fields.DateField'&gt;: &lt;class 'rest_framework.fields.DateField'&gt;, &lt;class 'django.db.models.fields.DateTimeField'&gt;: &lt;class 'rest_framework.fields.DateTimeField'&gt;, &lt;class 'django.db.models.fields.DecimalField'&gt;: &lt;class 'rest_framework.fields.DecimalField'&gt;, &lt;class 'django.db.models.fields.DurationField'&gt;: &lt;class 'rest_framework.fields.DurationField'&gt;, &lt;class 'django.db.models.fields.EmailField'&gt;: &lt;class 'rest_framework.fields.EmailField'&gt;, ...}</dl>
+
+<dl><dt><strong>serializer_related_field</strong> = &lt;class 'rest_framework.relations.PrimaryKeyRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_related_to_field</strong> = &lt;class 'rest_framework.relations.SlugRelatedField'&gt;<dd><span class="code">Un&nbsp;campo&nbsp;de&nbsp;lectura-escritura&nbsp;que&nbsp;representa&nbsp;el&nbsp;objetivo&nbsp;de&nbsp;la&nbsp;relación<br>
+por&nbsp;un&nbsp;atributo&nbsp;'slug'&nbsp;único.</span></dl>
+
+<dl><dt><strong>serializer_url_field</strong> = &lt;class 'rest_framework.relations.HyperlinkedIdentityField'&gt;<dd><span class="code">Un&nbsp;campo&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;que&nbsp;representa&nbsp;la&nbsp;URL&nbsp;de&nbsp;identidad&nbsp;del&nbsp;objeto&nbsp;mismo.<br>
+&nbsp;<br>
+Esto&nbsp;contrasta&nbsp;con&nbsp;`HyperlinkedRelatedField`&nbsp;que&nbsp;representa&nbsp;la<br>
+URL&nbsp;de&nbsp;relaciones&nbsp;hacia&nbsp;otros&nbsp;objetos.</span></dl>
+
+<dl><dt><strong>url_field_name</strong> = None</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><a name="BookingSerializer-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt></dl>
+
+<dl><dt><a name="BookingSerializer-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
+
+<dl><dt><a name="BookingSerializer-__repr__"><strong>__repr__</strong></a>(self)</dt><dd><span class="code">Los&nbsp;campos&nbsp;se&nbsp;representan&nbsp;usando&nbsp;sus&nbsp;argumentos&nbsp;iniciales&nbsp;de&nbsp;llamada.<br>
+Esto&nbsp;nos&nbsp;permite&nbsp;crear&nbsp;representaciones&nbsp;descriptivas&nbsp;para&nbsp;instancias<br>
+de&nbsp;serializadores&nbsp;que&nbsp;muestran&nbsp;todos&nbsp;los&nbsp;campos&nbsp;declarados.</span></dd></dl>
+
+<strong>fields</strong> = &lt;django.utils.functional.cached_property object&gt;
+<dl><dt><a name="BookingSerializer-get_initial"><strong>get_initial</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;un&nbsp;valor&nbsp;para&nbsp;usar&nbsp;cuando&nbsp;el&nbsp;campo&nbsp;se&nbsp;retorna&nbsp;como&nbsp;valor&nbsp;primitivo,<br>
+sin&nbsp;ninguna&nbsp;instancia&nbsp;de&nbsp;objeto.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_value"><strong>get_value</strong></a>(self, dictionary)</dt><dd><span class="code">Dado&nbsp;el&nbsp;dato&nbsp;primitivo&nbsp;*entrante*,&nbsp;retorna&nbsp;el&nbsp;valor&nbsp;para&nbsp;este&nbsp;campo<br>
+que&nbsp;debería&nbsp;ser&nbsp;validado&nbsp;y&nbsp;transformado&nbsp;a&nbsp;un&nbsp;valor&nbsp;nativo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-run_validation"><strong>run_validation</strong></a>(self, data=&lt;class 'rest_framework.fields.empty'&gt;)</dt><dd><span class="code">Sobrescribimos&nbsp;el&nbsp;`run_validation`&nbsp;por&nbsp;defecto,&nbsp;porque&nbsp;la&nbsp;validación<br>
+realizada&nbsp;por&nbsp;los&nbsp;validadores&nbsp;y&nbsp;el&nbsp;método&nbsp;`.<a href="#BookingSerializer-validate">validate</a>()`&nbsp;debería<br>
+ser&nbsp;convertida&nbsp;en&nbsp;un&nbsp;diccionario&nbsp;de&nbsp;errores&nbsp;con&nbsp;una&nbsp;clave&nbsp;'non_fields_error'.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-run_validators"><strong>run_validators</strong></a>(self, value)</dt><dd><span class="code">Agrega&nbsp;campos&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;con&nbsp;valores&nbsp;por&nbsp;defecto&nbsp;antes&nbsp;de&nbsp;correr&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-set_value"><strong>set_value</strong></a>(self, dictionary, keys, value)</dt><dd><span class="code">Similar&nbsp;al&nbsp;built-in&nbsp;de&nbsp;Python&nbsp;`dictionary[key]&nbsp;=&nbsp;value`,<br>
+pero&nbsp;toma&nbsp;una&nbsp;lista&nbsp;de&nbsp;claves&nbsp;anidadas&nbsp;en&nbsp;lugar&nbsp;de&nbsp;una&nbsp;sola&nbsp;clave.<br>
+&nbsp;<br>
+<a href="#BookingSerializer-set_value">set_value</a>({'a':&nbsp;1},&nbsp;[],&nbsp;{'b':&nbsp;2})&nbsp;-&gt;&nbsp;{'a':&nbsp;1,&nbsp;'b':&nbsp;2}<br>
+<a href="#BookingSerializer-set_value">set_value</a>({'a':&nbsp;1},&nbsp;['x'],&nbsp;2)&nbsp;-&gt;&nbsp;{'a':&nbsp;1,&nbsp;'x':&nbsp;2}<br>
+<a href="#BookingSerializer-set_value">set_value</a>({'a':&nbsp;1},&nbsp;['x',&nbsp;'y'],&nbsp;2)&nbsp;-&gt;&nbsp;{'a':&nbsp;1,&nbsp;'x':&nbsp;{'y':&nbsp;2}}</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-to_internal_value"><strong>to_internal_value</strong></a>(self, data)</dt><dd><span class="code">Diccionario&nbsp;de&nbsp;valores&nbsp;nativos&nbsp;&lt;-&nbsp;Diccionario&nbsp;de&nbsp;tipos&nbsp;de&nbsp;datos&nbsp;primitivos.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-to_representation"><strong>to_representation</strong></a>(self, instance)</dt><dd><span class="code">Instancia&nbsp;de&nbsp;objeto&nbsp;-&gt;&nbsp;Diccionario&nbsp;de&nbsp;tipos&nbsp;de&nbsp;datos&nbsp;primitivos&nbsp;(JSON).</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-validate"><strong>validate</strong></a>(self, attrs)</dt></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>data</strong></dt>
+</dl>
+<dl><dt><strong>errors</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>default_error_messages</strong> = {'invalid': 'Datos inválidos. Se esperaba un diccionario, pero se obtuvo {datatype}.'}</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="BookingSerializer-__init__"><strong>__init__</strong></a>(self, instance=None, data=&lt;class 'rest_framework.fields.empty'&gt;, **kwargs)</dt><dd><span class="code">Inicializa&nbsp;self.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-is_valid"><strong>is_valid</strong></a>(self, *, raise_exception=False)</dt></dl>
+
+<dl><dt><a name="BookingSerializer-save"><strong>save</strong></a>(self, **kwargs)</dt></dl>
+
+<hr>
+Métodos de clase heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="BookingSerializer-__class_getitem__"><strong>__class_getitem__</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> desde <a href="rest_framework.serializers.html#SerializerMetaclass">rest_framework.serializers.SerializerMetaclass</a></span></span></dt><dd><span class="code">#&nbsp;Permite&nbsp;a&nbsp;los&nbsp;chequeadores&nbsp;de&nbsp;tipos&nbsp;hacer&nbsp;serializadores&nbsp;genéricos.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-many_init"><strong>many_init</strong></a>(*args, **kwargs)<span class="grey"><span class="heading-text"> desde <a href="rest_framework.serializers.html#SerializerMetaclass">rest_framework.serializers.SerializerMetaclass</a></span></span></dt><dd><span class="code">Este&nbsp;método&nbsp;implementa&nbsp;la&nbsp;creación&nbsp;de&nbsp;una&nbsp;clase&nbsp;padre&nbsp;`ListSerializer`<br>
+cuando&nbsp;se&nbsp;usa&nbsp;`many=True`.&nbsp;Puedes&nbsp;personalizarlo&nbsp;si&nbsp;necesitas<br>
+controlar&nbsp;qué&nbsp;argumentos&nbsp;se&nbsp;pasan&nbsp;al&nbsp;padre&nbsp;y&nbsp;cuáles&nbsp;al&nbsp;hijo.<br>
+&nbsp;<br>
+Nota&nbsp;que&nbsp;somos&nbsp;precavidos&nbsp;al&nbsp;pasar&nbsp;la&nbsp;mayoría&nbsp;de&nbsp;los&nbsp;argumentos&nbsp;tanto<br>
+al&nbsp;padre&nbsp;como&nbsp;al&nbsp;hijo&nbsp;para&nbsp;tratar&nbsp;de&nbsp;cubrir&nbsp;el&nbsp;caso&nbsp;general.&nbsp;Si&nbsp;sobrescribes<br>
+este&nbsp;método,&nbsp;probablemente&nbsp;querrás&nbsp;algo&nbsp;mucho&nbsp;más&nbsp;simple,&nbsp;ej:<br>
+&nbsp;<br>
+@classmethod<br>
+def&nbsp;<a href="#BookingSerializer-many_init">many_init</a>(cls,&nbsp;*args,&nbsp;**kwargs):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;kwargs['child']&nbsp;=&nbsp;cls()<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;CustomListSerializer(*args,&nbsp;**kwargs)</span></dd></dl>
+
+<hr>
+Métodos estáticos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="BookingSerializer-__new__"><strong>__new__</strong></a>(cls, *args, **kwargs)</dt><dd><span class="code">Cuando&nbsp;un&nbsp;campo&nbsp;es&nbsp;instanciado,&nbsp;almacenamos&nbsp;los&nbsp;argumentos&nbsp;usados,<br>
+para&nbsp;poder&nbsp;presentar&nbsp;una&nbsp;representación&nbsp;útil&nbsp;del&nbsp;objeto.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><strong>validated_data</strong></dt>
+</dl>
+<hr>
+Métodos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><a name="BookingSerializer-__deepcopy__"><strong>__deepcopy__</strong></a>(self, memo)</dt><dd><span class="code">Cuando&nbsp;clonamos&nbsp;campos&nbsp;instanciamos&nbsp;usando&nbsp;los&nbsp;argumentos&nbsp;con&nbsp;los&nbsp;que<br>
+fueron&nbsp;creados&nbsp;originalmente,&nbsp;en&nbsp;lugar&nbsp;de&nbsp;copiar&nbsp;el&nbsp;estado&nbsp;completo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-bind"><strong>bind</strong></a>(self, field_name, parent)</dt><dd><span class="code">Inicializa&nbsp;el&nbsp;nombre&nbsp;del&nbsp;campo&nbsp;y&nbsp;el&nbsp;padre&nbsp;para&nbsp;la&nbsp;instancia&nbsp;del&nbsp;campo.<br>
+Llamado&nbsp;cuando&nbsp;un&nbsp;campo&nbsp;se&nbsp;agrega&nbsp;a&nbsp;la&nbsp;instancia&nbsp;del&nbsp;serializador&nbsp;padre.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-fail"><strong>fail</strong></a>(self, key, **kwargs)</dt><dd><span class="code">Un&nbsp;método&nbsp;de&nbsp;ayuda&nbsp;que&nbsp;simplemente&nbsp;lanza&nbsp;un&nbsp;error&nbsp;de&nbsp;validación.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_attribute"><strong>get_attribute</strong></a>(self, instance)</dt><dd><span class="code">Dada&nbsp;la&nbsp;instancia&nbsp;de&nbsp;objeto&nbsp;*saliente*,&nbsp;retorna&nbsp;el&nbsp;valor&nbsp;primitivo<br>
+que&nbsp;debería&nbsp;ser&nbsp;usado&nbsp;para&nbsp;este&nbsp;campo.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-get_default"><strong>get_default</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;valor&nbsp;por&nbsp;defecto&nbsp;a&nbsp;usar&nbsp;cuando&nbsp;se&nbsp;validan&nbsp;datos&nbsp;si&nbsp;no&nbsp;hay&nbsp;entrada<br>
+provista&nbsp;para&nbsp;este&nbsp;campo.<br>
+&nbsp;<br>
+Si&nbsp;no&nbsp;se&nbsp;ha&nbsp;establecido&nbsp;un&nbsp;default,&nbsp;esto&nbsp;lanzará&nbsp;`SkipField`,<br>
+indicando&nbsp;que&nbsp;ningún&nbsp;valor&nbsp;debería&nbsp;establecerse&nbsp;en&nbsp;los&nbsp;datos&nbsp;validados.</span></dd></dl>
+
+<dl><dt><a name="BookingSerializer-validate_empty_values"><strong>validate_empty_values</strong></a>(self, data)</dt><dd><span class="code">Valida&nbsp;valores&nbsp;vacíos,&nbsp;y&nbsp;ya&nbsp;sea:<br>
+&nbsp;<br>
+*&nbsp;Lanza&nbsp;`ValidationError`,&nbsp;indicando&nbsp;datos&nbsp;inválidos.<br>
+*&nbsp;Lanza&nbsp;`SkipField`,&nbsp;indicando&nbsp;que&nbsp;el&nbsp;campo&nbsp;debe&nbsp;ser&nbsp;ignorado.<br>
+*&nbsp;Retorna&nbsp;(True,&nbsp;data),&nbsp;indicando&nbsp;un&nbsp;valor&nbsp;vacío&nbsp;que&nbsp;debe&nbsp;retornarse<br>
+&nbsp;&nbsp;sin&nbsp;aplicar&nbsp;más&nbsp;validación.<br>
+*&nbsp;Retorna&nbsp;(False,&nbsp;data),&nbsp;indicando&nbsp;un&nbsp;valor&nbsp;no&nbsp;vacío,&nbsp;al&nbsp;cual&nbsp;se<br>
+&nbsp;&nbsp;debe&nbsp;aplicar&nbsp;validación&nbsp;normalmente.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>context</strong></dt>
+<dd><span class="code">Retorna&nbsp;el&nbsp;contexto&nbsp;pasado&nbsp;al&nbsp;serializador&nbsp;raíz&nbsp;en&nbsp;la&nbsp;inicialización.</span></dd>
+</dl>
+<dl><dt><strong>root</strong></dt>
+<dd><span class="code">Retorna&nbsp;el&nbsp;serializador&nbsp;de&nbsp;nivel&nbsp;superior&nbsp;para&nbsp;este&nbsp;campo.</span></dd>
+</dl>
+<hr>
+Descriptores de datos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">diccionario&nbsp;de&nbsp;variables&nbsp;de&nbsp;instancia</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">lista&nbsp;de&nbsp;referencias&nbsp;débiles&nbsp;al&nbsp;objeto</span></dd>
+</dl>
+<dl><dt><strong>validators</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>default_empty_html</strong> = &lt;class 'rest_framework.fields.empty'&gt;<dd><span class="code">Esta&nbsp;clase&nbsp;se&nbsp;usa&nbsp;para&nbsp;representar&nbsp;que&nbsp;no&nbsp;hay&nbsp;datos&nbsp;provistos&nbsp;para&nbsp;una<br>
+entrada&nbsp;o&nbsp;valor&nbsp;de&nbsp;salida&nbsp;dado.<br>
+&nbsp;<br>
+Es&nbsp;requerido&nbsp;porque&nbsp;`None`&nbsp;puede&nbsp;ser&nbsp;una&nbsp;entrada&nbsp;o&nbsp;salida&nbsp;válida.</span></dl>
+
+<dl><dt><strong>default_validators</strong> = []</dl>
+
+<dl><dt><strong>initial</strong> = None</dl>
+
+</td></tr></table></td></tr></table>
+</body></html>

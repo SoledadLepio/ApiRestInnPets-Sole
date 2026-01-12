@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Python: módulo bookings.models</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="bookings.html" class="white">bookings</a>.models</strong></td>
+<td class="extra"><a href=".">índice</a><br><a href="file:c%3A%5Cusers%5Csolel%5Conedrive%5Cescritorio%5Capirestinnpets%5Cbookings%5Cmodels.py">c:\users\solel\onedrive\escritorio\apirestinnpets\bookings\models.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Módulos</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="django.db.models.html">django.db.models</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Clases</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="django.db.models.base.html#Model">django.db.models.base.Model</a>(<a href="django.db.models.utils.html#AltersData">django.db.models.utils.AltersData</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="bookings.models.html#Booking">Booking</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="Booking">clase <strong>Booking</strong></a>(<a href="django.db.models.base.html#Model">django.db.models.base.Model</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#Booking">Booking</a>(*args,&nbsp;**kwargs)<br>
+&nbsp;<br>
+Modelo&nbsp;principal&nbsp;que&nbsp;representa&nbsp;una&nbsp;Reserva&nbsp;de&nbsp;servicio.<br>
+Relaciona&nbsp;al&nbsp;Dueño&nbsp;(Owner)&nbsp;con&nbsp;un&nbsp;Servicio&nbsp;(Service).<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Orden de resolución de métodos:</dt>
+<dd><a href="bookings.models.html#Booking">Booking</a></dd>
+<dd><a href="django.db.models.base.html#Model">django.db.models.base.Model</a></dd>
+<dd><a href="django.db.models.utils.html#AltersData">django.db.models.utils.AltersData</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Métodos definidos aquí:<br>
+<dl><dt><a name="Booking-__str__"><strong>__str__</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;representación&nbsp;en&nbsp;texto&nbsp;de&nbsp;la&nbsp;reserva.</span></dd></dl>
+
+<strong>created_at</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<strong>end_date</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<dl><dt><a name="Booking-get_next_by_created_at"><strong>get_next_by_created_at</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: created_at&gt;, is_next=True, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_next_by_end_date"><strong>get_next_by_end_date</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: end_date&gt;, is_next=True, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_next_by_start_date"><strong>get_next_by_start_date</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: start_date&gt;, is_next=True, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_next_by_updated_at"><strong>get_next_by_updated_at</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: updated_at&gt;, is_next=True, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_previous_by_created_at"><strong>get_previous_by_created_at</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: created_at&gt;, is_next=False, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_previous_by_end_date"><strong>get_previous_by_end_date</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: end_date&gt;, is_next=False, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_previous_by_start_date"><strong>get_previous_by_start_date</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: start_date&gt;, is_next=False, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_previous_by_updated_at"><strong>get_previous_by_updated_at</strong></a> = _method(self, *, field=&lt;django.db.models.fields.DateTimeField: updated_at&gt;, is_next=False, **kwargs)</dt></dl>
+
+<dl><dt><a name="Booking-get_status_display"><strong>get_status_display</strong></a> = _method(self, *, field=&lt;django.db.models.fields.CharField: status&gt;)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;nombre&nbsp;legible&nbsp;del&nbsp;estado&nbsp;actual.</span></dd></dl>
+
+<strong>id</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<strong>notes</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<strong>start_date</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<strong>status</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<strong>total_price</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<strong>updated_at</strong> = &lt;django.db.models.query_utils.DeferredAttribute object&gt;
+<hr>
+Descriptores de datos definidos aquí:<br>
+<dl><dt><strong>chat_room</strong></dt>
+</dl>
+<dl><dt><strong>owner</strong></dt>
+</dl>
+<dl><dt><strong>owner_id</strong></dt>
+</dl>
+<dl><dt><strong>payment</strong></dt>
+</dl>
+<dl><dt><strong>review</strong></dt>
+</dl>
+<dl><dt><strong>service</strong></dt>
+</dl>
+<dl><dt><strong>service_id</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos definidos aquí:<br>
+<dl><dt><strong>DoesNotExist</strong> = &lt;class 'bookings.models.Booking.DoesNotExist'&gt;</dl>
+
+<dl><dt><strong>MultipleObjectsReturned</strong> = &lt;class 'bookings.models.Booking.MultipleObjectsReturned'&gt;</dl>
+
+<dl><dt><strong>Status</strong> = &lt;enum 'Status'&gt;<dd><span class="code">#&nbsp;Enumeración&nbsp;de&nbsp;Estados&nbsp;de&nbsp;la&nbsp;reserva&nbsp;(PENDIENTE,&nbsp;CONFIRMADA,&nbsp;PAGADA,&nbsp;etc.)</span></dl>
+
+<dl><dt><strong>objects</strong> = &lt;django.db.models.manager.Manager object&gt;</dl>
+
+<hr>
+Métodos heredados de <a href="django.db.models.base.html#Model">django.db.models.base.Model</a>:<br>
+<dl><dt><a name="Booking-__eq__"><strong>__eq__</strong></a>(self, other)</dt><dd><span class="code">Retorna&nbsp;self==value.</span></dd></dl>
+
+<dl><dt><a name="Booking-__getstate__"><strong>__getstate__</strong></a>(self)</dt><dd><span class="code">Hook&nbsp;para&nbsp;permitir&nbsp;escoger&nbsp;los&nbsp;atributos&nbsp;a&nbsp;serializar&nbsp;(pickle).</span></dd></dl>
+
+<dl><dt><a name="Booking-__hash__"><strong>__hash__</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;hash(self).</span></dd></dl>
+
+<dl><dt><a name="Booking-__init__"><strong>__init__</strong></a>(self, *args, **kwargs)</dt><dd><span class="code">Inicializa&nbsp;la&nbsp;instancia.</span></dd></dl>
+
+<dl><dt><a name="Booking-__reduce__"><strong>__reduce__</strong></a>(self)</dt><dd><span class="code">Ayudante&nbsp;para&nbsp;pickle.</span></dd></dl>
+
+<dl><dt><a name="Booking-__repr__"><strong>__repr__</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;repr(self).</span></dd></dl>
+
+<dl><dt><a name="Booking-__setstate__"><strong>__setstate__</strong></a>(self, state)</dt></dl>
+
+<dl><dt>async <a name="Booking-adelete"><strong>adelete</strong></a>(self, using=None, keep_parents=False)</dt></dl>
+
+<dl><dt>async <a name="Booking-arefresh_from_db"><strong>arefresh_from_db</strong></a>(self, using=None, fields=None, from_queryset=None)</dt></dl>
+
+<dl><dt>async <a name="Booking-asave"><strong>asave</strong></a>(self, *args, force_insert=False, force_update=False, using=None, update_fields=None)</dt><dd><span class="code">#&nbsp;Versión&nbsp;asíncrona&nbsp;de&nbsp;save().</span></dd></dl>
+
+<dl><dt><a name="Booking-clean"><strong>clean</strong></a>(self)</dt><dd><span class="code">Hook&nbsp;para&nbsp;hacer&nbsp;cualquier&nbsp;validación&nbsp;extra&nbsp;a&nbsp;nivel&nbsp;de&nbsp;modelo&nbsp;después&nbsp;de&nbsp;que<br>
+<a href="#Booking-clean">clean</a>()&nbsp;haya&nbsp;sido&nbsp;llamado&nbsp;en&nbsp;cada&nbsp;campo&nbsp;por&nbsp;self.<strong>clean_fields</strong>.<br>
+Cualquier&nbsp;ValidationError&nbsp;lanzado&nbsp;aquí&nbsp;no&nbsp;se&nbsp;asociará&nbsp;a&nbsp;un&nbsp;campo&nbsp;específico.</span></dd></dl>
+
+<dl><dt><a name="Booking-clean_fields"><strong>clean_fields</strong></a>(self, exclude=None)</dt><dd><span class="code">Limpia&nbsp;todos&nbsp;los&nbsp;campos&nbsp;y&nbsp;lanza&nbsp;un&nbsp;ValidationError&nbsp;con&nbsp;un&nbsp;diccionario<br>
+de&nbsp;todos&nbsp;los&nbsp;errores&nbsp;de&nbsp;validación&nbsp;si&nbsp;ocurre&nbsp;alguno.</span></dd></dl>
+
+<dl><dt><a name="Booking-date_error_message"><strong>date_error_message</strong></a>(self, lookup_type, field_name, unique_for)</dt></dl>
+
+<dl><dt><a name="Booking-delete"><strong>delete</strong></a>(self, using=None, keep_parents=False)</dt></dl>
+
+<dl><dt><a name="Booking-full_clean"><strong>full_clean</strong></a>(self, exclude=None, validate_unique=True, validate_constraints=True)</dt><dd><span class="code">Llama&nbsp;a&nbsp;<a href="#Booking-clean_fields">clean_fields</a>(),&nbsp;<a href="#Booking-clean">clean</a>(),&nbsp;<a href="#Booking-validate_unique">validate_unique</a>(),&nbsp;y<br>
+<a href="#Booking-validate_constraints">validate_constraints</a>()&nbsp;en&nbsp;el&nbsp;modelo.&nbsp;Lanza&nbsp;un&nbsp;ValidationError&nbsp;si&nbsp;hay&nbsp;errores.</span></dd></dl>
+
+<dl><dt><a name="Booking-get_constraints"><strong>get_constraints</strong></a>(self)</dt></dl>
+
+<dl><dt><a name="Booking-get_deferred_fields"><strong>get_deferred_fields</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;un&nbsp;set&nbsp;con&nbsp;los&nbsp;nombres&nbsp;de&nbsp;los&nbsp;campos&nbsp;diferidos&nbsp;para&nbsp;esta&nbsp;instancia.</span></dd></dl>
+
+<dl><dt><a name="Booking-prepare_database_save"><strong>prepare_database_save</strong></a>(self, field)</dt></dl>
+
+<dl><dt><a name="Booking-refresh_from_db"><strong>refresh_from_db</strong></a>(self, using=None, fields=None, from_queryset=None)</dt><dd><span class="code">Recarga&nbsp;los&nbsp;valores&nbsp;de&nbsp;los&nbsp;campos&nbsp;desde&nbsp;la&nbsp;base&nbsp;de&nbsp;datos.<br>
+&nbsp;<br>
+Por&nbsp;defecto,&nbsp;la&nbsp;recarga&nbsp;ocurre&nbsp;desde&nbsp;la&nbsp;BD&nbsp;donde&nbsp;la&nbsp;instancia&nbsp;fue&nbsp;cargada.</span></dd></dl>
+
+<dl><dt><a name="Booking-save"><strong>save</strong></a>(self, *args, force_insert=False, force_update=False, using=None, update_fields=None)</dt><dd><span class="code">Guarda&nbsp;la&nbsp;instancia&nbsp;actual.&nbsp;Sobrescribe&nbsp;esto&nbsp;en&nbsp;una&nbsp;subclase&nbsp;si&nbsp;quieres<br>
+controlar&nbsp;el&nbsp;proceso&nbsp;de&nbsp;guardado.</span></dd></dl>
+
+<dl><dt><a name="Booking-save_base"><strong>save_base</strong></a>(self, raw=False, force_insert=False, force_update=False, using=None, update_fields=None)</dt><dd><span class="code">Maneja&nbsp;las&nbsp;partes&nbsp;de&nbsp;guardado&nbsp;que&nbsp;deben&nbsp;hacerse&nbsp;solo&nbsp;una&nbsp;vez,<br>
+pero&nbsp;que&nbsp;son&nbsp;necesarias&nbsp;incluso&nbsp;en&nbsp;guardados&nbsp;'raw'.</span></dd></dl>
+
+<dl><dt><a name="Booking-serializable_value"><strong>serializable_value</strong></a>(self, field_name)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;valor&nbsp;del&nbsp;campo&nbsp;para&nbsp;esta&nbsp;instancia.</span></dd></dl>
+
+<dl><dt><a name="Booking-unique_error_message"><strong>unique_error_message</strong></a>(self, model_class, unique_check)</dt></dl>
+
+<dl><dt><a name="Booking-validate_constraints"><strong>validate_constraints</strong></a>(self, exclude=None)</dt></dl>
+
+<dl><dt><a name="Booking-validate_unique"><strong>validate_unique</strong></a>(self, exclude=None)</dt><dd><span class="code">Verifica&nbsp;restricciones&nbsp;únicas&nbsp;en&nbsp;el&nbsp;modelo&nbsp;y&nbsp;lanza&nbsp;ValidationError&nbsp;si&nbsp;alguna<br>
+falla.</span></dd></dl>
+
+<hr>
+Métodos de clase heredados de <a href="django.db.models.base.html#Model">django.db.models.base.Model</a>:<br>
+<dl><dt><a name="Booking-check"><strong>check</strong></a>(**kwargs)<span class="grey"><span class="heading-text"> desde <a href="django.db.models.base.html#ModelBase">django.db.models.base.ModelBase</a></span></span></dt></dl>
+
+<dl><dt><a name="Booking-from_db"><strong>from_db</strong></a>(db, field_names, values)<span class="grey"><span class="heading-text"> desde <a href="django.db.models.base.html#ModelBase">django.db.models.base.ModelBase</a></span></span></dt></dl>
+
+<hr>
+Descriptores de datos heredados de <a href="django.db.models.base.html#Model">django.db.models.base.Model</a>:<br>
+<dl><dt><strong>pk</strong></dt>
+</dl>
+<hr>
+Métodos de clase heredados de <a href="django.db.models.utils.html#AltersData">django.db.models.utils.AltersData</a>:<br>
+<dl><dt><a name="Booking-__init_subclass__"><strong>__init_subclass__</strong></a>(**kwargs)<span class="grey"><span class="heading-text"> desde <a href="django.db.models.base.html#ModelBase">django.db.models.base.ModelBase</a></span></span></dt><dd><span class="code">Este&nbsp;método&nbsp;se&nbsp;llama&nbsp;cuando&nbsp;la&nbsp;clase&nbsp;es&nbsp;subclaseada.</span></dd></dl>
+
+<hr>
+Descriptores de datos heredados de <a href="django.db.models.utils.html#AltersData">django.db.models.utils.AltersData</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">diccionario&nbsp;de&nbsp;variables&nbsp;de&nbsp;instancia</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">lista&nbsp;de&nbsp;referencias&nbsp;débiles&nbsp;al&nbsp;objeto</span></dd>
+</dl>
+</td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Datos y Configuración</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>settings</strong> = &lt;LazySettings "ApiRestInnPets.settings"&gt;</td></tr></table>
+</body></html>

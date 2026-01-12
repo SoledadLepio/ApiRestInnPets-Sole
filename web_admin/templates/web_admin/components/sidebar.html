@@ -1,0 +1,97 @@
+    <aside class="sidebar">
+    <div class="sidebar-logo">
+        <div class="sidebar-logo-icon">🏠</div>
+        <div class="sidebar-logo-text">
+            <div class="brand">InnPets</div>
+            <div class="subtitle">Admin Panel</div>
+        </div>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="sidebar-section-title">Principal</div>
+        <a class="sidebar-menu-item active" onclick="navigateToScreen('dashboard')">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('analytics')">
+            <span class="icon">📈</span>
+            <span>Analíticas</span>
+        </a>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="sidebar-section-title">Gestión</div>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('users')">
+            <span class="icon">👥</span>
+            <span>Usuarios</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('providers')">
+            <span class="icon">💼</span>
+            <span>Proveedores</span>
+            <span class="badge">3</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('services')">
+            <span class="icon">🎯</span>
+            <span>Servicios</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('bookings')">
+            <span class="icon">📅</span>
+            <span>Reservas</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('certifications')">
+            <span class="icon">🏆</span>
+            <span>Certificaciones</span>
+            <span class="badge">5</span>
+        </a>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="sidebar-section-title">Soporte</div>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('tickets')">
+            <span class="icon">🎫</span>
+            <span>Tickets</span>
+            <span class="badge">12</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('reports')">
+            <span class="icon">🚨</span>
+            <span>Reportes</span>
+            <span class="badge">7</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('chat')">
+            <span class="icon">💬</span>
+            <span>Chat en Vivo</span>
+        </a>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="sidebar-section-title">Finanzas</div>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('finances')">
+            <span class="icon">💰</span>
+            <span>Finanzas</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('payments')">
+            <span class="icon">💳</span>
+            <span>Pagos</span>
+        </a>
+    </div>
+
+    <div class="sidebar-section">
+        <div class="sidebar-section-title">Sistema</div>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('audit')">
+            <span class="icon">📋</span>
+            <span>Auditoría</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('settings')">
+            <span class="icon">⚙️</span>
+            <span>Configuración</span>
+        </a>
+        <a class="sidebar-menu-item" onclick="navigateToScreen('admins')">
+            <span class="icon">👨‍💼</span>
+            <span>Administradores</span>
+        </a>
+        <a class="sidebar-menu-item" href="{% url 'admin_logout' %}" style="color: var(--danger);">
+            <span class="icon">🚪</span>
+            <span>Cerrar Sesión</span>
+        </a>
+    </div>
+</aside>

@@ -1,0 +1,29 @@
+<div id="services" class="screen">
+    <div class="content">
+        <div class="page-header"><h1 class="page-title">Gestión de Servicios</h1></div>
+        <div class="table-container">
+            <div class="table-header"><h3>Servicios Activos</h3></div>
+            <table>
+                <thead>
+                    <tr><th>Servicio</th><th>Proveedor</th><th>Tipo</th><th>Precio</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                    {% for service in all_services_list %}
+                    <tr>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <div style="font-size: 1.5rem;">🐕</div>
+                                <div><div style="font-weight: 600;">{{ service.title }}</div><div style="font-size: 0.75rem; color: var(--text-muted);">ID: {{ service.id }}</div></div>
+                            </div>
+                        </td>
+                        <td>{{ service.provider.first_name }}</td>
+                        <td><span class="badge badge-info">{{ service.service_type }}</span></td>
+                        <td>${{ service.price }}</td>
+                        <td>{% if service.is_active %}<span class="badge badge-success">Activo</span>{% else %}<span class="badge badge-danger">Inactivo</span>{% endif %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

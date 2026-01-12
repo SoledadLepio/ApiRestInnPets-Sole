@@ -1,0 +1,416 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnPets Admin - Panel de Administración</title>
+    <link rel="stylesheet" href="{% static 'web_admin/css/style.css' %}">
+</head>
+<body>
+
+    {% include 'web_admin/components/sidebar.html' %}
+
+    <div class="main-wrapper">
+        
+        <div class="topbar">
+            <div class="topbar-left">
+                <div class="search-box">
+                    <span>🔍</span>
+                    <input type="text" placeholder="Buscar usuarios, servicios, reservas...">
+                </div>
+            </div>
+
+            <div class="topbar-right">
+                <div class="topbar-icon-btn">
+                    <span>🔔</span>
+                    <div class="notification-dot"></div>
+                </div>
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        {% if request.user.first_name %}
+                            {{ request.user.first_name|first }}{{ request.user.last_name|first }}
+                        {% else %}
+                            A
+                        {% endif %}
+                    </div>
+                    <div class="user-info">
+                        <div class="user-name">{{ request.user.first_name }} {{ request.user.last_name }}</div>
+                        <div class="user-role">
+                            {% if request.user.is_superuser %}Super Admin{% else %}Staff{% endif %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="dashboard" class="screen active">
+            <div class="content">
+                <div class="page-header">
+                    <h1 class="page-title">Dashboard General</h1>
+                    <p class="page-subtitle">Visión general de la plataforma InnPets</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-label">Total Usuarios</div>
+                        <div class="stat-value">{{ total_users }}</div>
+                        <div class="stat-change positive"><span>↗</span><span>+12.5%</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Proveedores Activos</div>
+                        <div class="stat-value">{{ total_providers }}</div>
+                        <div class="stat-change positive"><span>↗</span><span>+8.2%</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Reservas Activas</div>
+                        <div class="stat-value">{{ active_bookings }}</div>
+                        <div class="stat-change positive"><span>↗</span><span>+15.3%</span></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-label">Ingresos del Mes</div>
+                        <div class="stat-value">${{ total_revenue }}</div>
+                        <div class="stat-change positive"><span>↗</span><span>+23.1%</span></div>
+                    </div>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; margin-top: 1.5rem;">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Ingresos por Comisiones</h3>
+                        </div>
+                        <div class="chart-placeholder">📈 Gráfico de líneas (Próximamente)</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Actividad Reciente</h3>
+                        </div>
+                        <div class="activity-log">
+                            <div class="activity-item">
+                                <div class="activity-icon">👤</div>
+                                <div class="activity-content">
+                                    <div class="activity-title">Sistema Iniciado</div>
+                                    <div class="activity-description">Panel cargado correctamente</div>
+                                    <div class="activity-time">Ahora</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="users" class="screen">
+            <div class="content">
+                <div class="page-header">
+                    <h1 class="page-title">Gestión de Usuarios</h1>
+                    <div class="page-actions">
+                        <button class="btn btn-primary"><span>➕</span><span>Agregar Usuario</span></button>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <div class="table-header"><h3>Usuarios Registrados (Dueños)</h3></div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Usuario</th>
+                                <th>Email</th>
+                                <th>Rol</th>
+                                <th>Registro</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for user in all_users_list %}
+                            <tr>
+                                <td>
+                                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                        <div class="avatar">
+                                            {% if user.first_name %}{{ user.first_name|first }}{% else %}U{% endif %}
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600;">{{ user.first_name }} {{ user.last_name }}</div>
+                                            <div style="font-size: 0.75rem; color: var(--text-muted);">ID: {{ user.id }}</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>{{ user.email }}</td>
+                                <td><span class="badge badge-primary">Dueño</span></td>
+                                <td>{{ user.date_joined|date:"d M Y" }}</td>
+                                <td>
+                                    {% if user.is_active %}
+                                        <span class="badge badge-success">Activo</span>
+                                    {% else %}
+                                        <span class="badge badge-danger">Suspendido</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <div style="display: flex; gap: 0.5rem;">
+                                        <button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;" onclick="navigateToScreen('user-detail')">Ver</button>
+                                        
+                                        <form action="{% url 'toggle_user_status' user.id %}" method="POST" style="margin:0;">
+                                            {% csrf_token %}
+                                            {% if user.is_active %}
+                                                <button type="submit" class="btn btn-danger" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;" title="Suspender">🚫</button>
+                                            {% else %}
+                                                <button type="submit" class="btn btn-success" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;" title="Activar">✅</button>
+                                            {% endif %}
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr><td colspan="6" style="text-align: center; padding: 2rem;">No hay usuarios registrados.</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="providers" class="screen">
+            <div class="content">
+                <div class="page-header"><h1 class="page-title">Gestión de Proveedores</h1></div>
+                <div class="table-container">
+                    <div class="table-header"><h3>Proveedores Registrados</h3></div>
+                    <table>
+                        <thead>
+                            <tr><th>Proveedor</th><th>Certificación</th><th>Email</th><th>Estado</th><th>Acciones</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for provider in all_providers_list %}
+                            <tr>
+                                <td>
+                                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                        <div class="avatar">P</div>
+                                        <div>
+                                            <div style="font-weight: 600;">{{ provider.first_name }} {{ provider.last_name }}</div>
+                                            <div style="font-size: 0.75rem; color: var(--text-muted);">ID: {{ provider.id }}</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>
+                                    {% if provider.provider_profile.is_certified %}
+                                        <span class="badge badge-success">Certificado</span>
+                                    {% else %}
+                                        <span class="badge badge-warning">Sin Certificar</span>
+                                    {% endif %}
+                                </td>
+                                <td>{{ provider.email }}</td>
+                                <td>
+                                    {% if provider.is_active %}
+                                        <span class="badge badge-success">Activo</span>
+                                    {% else %}
+                                        <span class="badge badge-danger">Suspendido</span>
+                                    {% endif %}
+                                </td>
+                                <td><button class="btn btn-secondary">Ver</button></td>
+                            </tr>
+                            {% empty %}
+                            <tr><td colspan="5" style="text-align: center; padding: 2rem;">No hay proveedores registrados.</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="services" class="screen">
+            <div class="content">
+                <div class="page-header"><h1 class="page-title">Gestión de Servicios</h1></div>
+                <div class="table-container">
+                    <div class="table-header"><h3>Servicios Activos</h3></div>
+                    <table>
+                        <thead>
+                            <tr><th>Servicio</th><th>Proveedor</th><th>Tipo</th><th>Precio</th><th>Estado</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for service in all_services_list %}
+                            <tr>
+                                <td>
+                                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                        <div style="font-size: 1.5rem;">🐕</div>
+                                        <div>
+                                            <div style="font-weight: 600;">{{ service.title }}</div>
+                                            <div style="font-size: 0.75rem; color: var(--text-muted);">ID: {{ service.id }}</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>{{ service.provider.first_name }}</td>
+                                <td><span class="badge badge-info">{{ service.service_type }}</span></td>
+                                <td>${{ service.price }}</td>
+                                <td>
+                                    {% if service.is_active %}
+                                        <span class="badge badge-success">Activo</span>
+                                    {% else %}
+                                        <span class="badge badge-danger">Inactivo</span>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr><td colspan="5" style="text-align: center; padding: 2rem;">No hay servicios creados.</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="bookings" class="screen">
+            <div class="content">
+                <div class="page-header"><h1 class="page-title">Gestión de Reservas</h1></div>
+                <div class="table-container">
+                    <div class="table-header"><h3>Todas las Reservas</h3></div>
+                    <table>
+                        <thead>
+                            <tr><th>ID</th><th>Usuario</th><th>Servicio</th><th>Fechas</th><th>Monto</th><th>Estado</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for booking in all_bookings_list %}
+                            <tr>
+                                <td><strong>#{{ booking.id }}</strong></td>
+                                <td>{{ booking.owner.first_name }}</td>
+                                <td>{{ booking.service.title }}</td>
+                                <td>{{ booking.start_date|date:"d M" }}</td>
+                                <td style="font-weight: 700; color: var(--primary);">${{ booking.total_price }}</td>
+                                <td>
+                                    <span class="badge badge-info">{{ booking.status }}</span>
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr><td colspan="6" style="text-align: center; padding: 2rem;">No hay reservas registradas.</td></tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="admins" class="screen">
+            <div class="content">
+                <div class="page-header">
+                    <h1 class="page-title">Gestión de Administradores (REAL)</h1>
+                    <div class="page-actions">
+                        <button class="btn btn-primary" onclick="openModal('add-admin-modal')">
+                            <span>➕</span><span>Agregar</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <div class="table-header"><h3>Administradores del Sistema</h3></div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Administrador</th>
+                                <th>Email</th>
+                                <th>Rol</th>
+                                <th>Último Acceso</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for admin in admins_list %}
+                            <tr>
+                                <td>
+                                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                        <div class="avatar">
+                                            {% if admin.first_name %}
+                                                {{ admin.first_name|first }}{{ admin.last_name|first }}
+                                            {% else %}
+                                                {{ admin.email|first|upper }}
+                                            {% endif %}
+                                        </div>
+                                        <div>
+                                            <div style="font-weight: 600;">
+                                                {% if admin.first_name %}
+                                                    {{ admin.first_name }} {{ admin.last_name }}
+                                                {% else %}
+                                                    Usuario {{ admin.id }}
+                                                {% endif %}
+                                            </div>
+                                            <div style="font-size: 0.75rem; color: var(--text-muted);">ID: {{ admin.id }}</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>{{ admin.email }}</td>
+                                <td>
+                                    {% if admin.is_superuser %}
+                                        <span class="badge badge-danger">Super Admin</span>
+                                    {% else %}
+                                        <span class="badge badge-info">Staff / Admin</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {% if admin.last_login %}
+                                        {{ admin.last_login|date:"d M Y H:i" }}
+                                    {% else %}
+                                        Nunca
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {% if admin.is_active %}
+                                        <span class="badge badge-success">Activo</span>
+                                    {% else %}
+                                        <span class="badge badge-danger">Inactivo</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <button class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.75rem;">Editar</button>
+                                </td>
+                            </tr>
+                            {% empty %}
+                            <tr>
+                                <td colspan="6" style="text-align: center; padding: 2rem;">
+                                    No hay administradores (Revisa que tengan 'is_staff=True').
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        {% include 'web_admin/screens/certifications.html' %}
+        {% include 'web_admin/screens/tickets.html' %}
+        {% include 'web_admin/screens/reports.html' %}
+        {% include 'web_admin/screens/chat.html' %}
+        {% include 'web_admin/screens/finances.html' %}
+        {% include 'web_admin/screens/payments.html' %}
+        {% include 'web_admin/screens/analytics.html' %}
+        {% include 'web_admin/screens/audit.html' %}
+        {% include 'web_admin/screens/settings.html' %}
+        
+        <div id="user-detail" class="screen">
+            <div class="content">
+                <div class="page-header">
+                    <button class="btn btn-secondary" onclick="navigateToScreen('users')" style="margin-bottom: 1rem;">
+                        <span>←</span><span>Volver a Usuarios</span>
+                    </button>
+                    <h1 class="page-title">Detalle de Usuario</h1>
+                </div>
+                <div class="card">
+                    <p>Seleccione un usuario de la tabla para ver sus detalles reales.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal-overlay" id="add-admin-modal">
+        <div class="modal">
+            <div class="modal-header"><h2 class="modal-title">Agregar Nuevo Administrador</h2></div>
+            <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input"></div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('add-admin-modal')">Cancelar</button>
+                <button class="btn btn-primary">Crear</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{% static 'web_admin/js/dashboard.js' %}"></script>
+</body>
+</html>

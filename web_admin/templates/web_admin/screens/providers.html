@@ -1,0 +1,30 @@
+<div id="providers" class="screen">
+    <div class="content">
+        <div class="page-header"><h1 class="page-title">Gestión de Proveedores</h1></div>
+        <div class="table-container">
+            <div class="table-header"><h3>Proveedores Registrados</h3></div>
+            <table>
+                <thead>
+                    <tr><th>Proveedor</th><th>Certificación</th><th>Servicios</th><th>Rating</th><th>Estado</th><th>Acciones</th></tr>
+                </thead>
+                <tbody>
+                    {% for provider in all_providers_list %}
+                    <tr>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <div class="avatar">P</div>
+                                <div><div style="font-weight: 600;">{{ provider.first_name }}</div><div style="font-size: 0.75rem; color: var(--text-muted);">{{ provider.email }}</div></div>
+                            </div>
+                        </td>
+                        <td>{% if provider.provider_profile.is_certified %}<span class="badge badge-success">Certificado</span>{% else %}<span class="badge badge-warning">No Certificado</span>{% endif %}</td>
+                        <td>-</td>
+                        <td>⭐ 5.0</td>
+                        <td>{% if provider.is_active %}<span class="badge badge-success">Activo</span>{% else %}<span class="badge badge-danger">Suspendido</span>{% endif %}</td>
+                        <td><button class="btn btn-secondary">Ver</button></td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,33 @@
+<div class="modal-overlay" id="add-admin-modal">
+    <div class="modal">
+        <div class="modal-header">
+            <h2 class="modal-title">Agregar Nuevo Administrador</h2>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Nombre Completo</label>
+            <input type="text" class="form-input" placeholder="Juan Pérez">
+        </div>
+        <div class="form-group">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-input" placeholder="juan@innpets.com">
+        </div>
+        <div class="form-group">
+            <label class="form-label">Rol</label>
+            <select class="form-select">
+                <option>Seleccionar...</option>
+                <option>Super Admin</option>
+                <option>Admin</option>
+                <option>Soporte</option>
+                <option>Finanzas</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label class="form-label">Contraseña Temporal</label>
+            <input type="password" class="form-input" placeholder="••••••••">
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-secondary" onclick="closeModal('add-admin-modal')">Cancelar</button>
+            <button class="btn btn-primary">Crear Administrador</button>
+        </div>
+    </div>
+</div>

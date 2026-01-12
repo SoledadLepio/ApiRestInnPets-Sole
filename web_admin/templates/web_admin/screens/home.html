@@ -1,0 +1,31 @@
+<div id="dashboard" class="screen active">
+    <div class="content">
+        <div class="page-header">
+            <h1 class="page-title">Dashboard General</h1>
+            <p class="page-subtitle">Visión general de la plataforma InnPets</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-label">Total Usuarios</div>
+                <div class="stat-value">{{ total_users }}</div>
+                <div class="stat-change positive"><span>↗</span><span>+12.5%</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Proveedores Activos</div>
+                <div class="stat-value">{{ total_providers }}</div>
+                <div class="stat-change positive"><span>↗</span><span>+8.2%</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Reservas Activas</div>
+                <div class="stat-value">{{ active_bookings }}</div>
+                <div class="stat-change positive"><span>↗</span><span>+15.3%</span></div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Ingresos del Mes</div>
+                <div class="stat-value">${{ total_revenue }}</div>
+                <div class="stat-change positive"><span>↗</span><span>+23.1%</span></div>
+            </div>
+        </div>
+        </div>
+</div>

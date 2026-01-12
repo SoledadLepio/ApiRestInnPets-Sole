@@ -1,0 +1,83 @@
+<div id="users" class="screen">
+    <div class="content">
+        <div class="page-header">
+            <h1 class="page-title">Gestión de Usuarios</h1>
+            <div class="page-actions">
+                <button class="btn btn-primary"><span>➕</span><span>Agregar Usuario</span></button>
+            </div>
+        </div>
+        <div class="table-container">
+            <div class="table-header"><h3>Usuarios Registrados</h3></div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Usuario</th>
+                        <th>Email</th>
+                        <th>Rol</th>
+                        <th>Reservas</th>
+                        <th>Registro</th>
+                        <th>Estado</th>
+                        <th>Acciones</th> </tr>
+                </thead>
+                <tbody>
+                    {% for user in all_users_list %}
+                    <tr>
+                        <td>
+                            <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                <div class="avatar">
+                                    {% if user.first_name %}{{ user.first_name|first }}{% else %}U{% endif %}
+                                </div>
+                                <div>
+                                    <div style="font-weight: 600;">{{ user.first_name }} {{ user.last_name }}</div>
+                                    <div style="font-size: 0.75rem; color: var(--text-muted);">ID: {{ user.id }}</div>
+                                </div>
+                            </div>
+                        </td>
+                        <td>{{ user.email }}</td>
+                        <td>
+                            {% if user.user_type == 'PP' %}
+                                <span class="badge badge-primary">Dueño</span>
+                            {% elif user.user_type == 'IP' %}
+                                <span class="badge badge-info">Cuidador</span>
+                            {% else %}
+                                <span class="badge badge-warning">Admin</span>
+                            {% endif %}
+                        </td>
+                        <td>-</td>
+                        <td>{{ user.date_joined|date:"d M Y" }}</td>
+                        <td>
+                            {% if user.is_active %}
+                                <span class="badge badge-success">Activo</span>
+                            {% else %}
+                                <span class="badge badge-danger">Suspendido</span>
+                            {% endif %}
+                        </td>
+                        
+                        <td>
+                            <div style="display: flex; gap: 0.5rem;">
+                                <button class="btn btn-secondary" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;" onclick="navigateToScreen('user-detail')">Ver</button>
+                                
+                                <form action="{% url 'toggle_user_status' user.id %}" method="POST" style="margin:0;">
+                                    {% csrf_token %}
+                                    
+                                    {% if user.is_active %}
+                                        <button type="submit" class="btn btn-danger" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;" title="Suspender Usuario">
+                                            🚫
+                                        </button>
+                                    {% else %}
+                                        <button type="submit" class="btn btn-success" style="padding: 0.25rem 0.5rem; font-size: 0.75rem;" title="Reactivar Usuario">
+                                            ✅
+                                        </button>
+                                    {% endif %}
+                                </form>
+                            </div>
+                        </td>
+                        </tr>
+                    {% empty %}
+                    <tr><td colspan="7" style="text-align: center; padding: 2rem;">No hay usuarios.</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

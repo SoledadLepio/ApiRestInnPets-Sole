@@ -1,0 +1,28 @@
+<div id="chat" class="screen">
+    <div class="content">
+        <div class="page-header">
+            <h1 class="page-title">Chat en Vivo</h1>
+            <p class="page-subtitle">Atención en tiempo real a usuarios y proveedores</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 300px 1fr; gap: 1.5rem; height: calc(100vh - 250px);">
+            <div class="card" style="padding: 0; overflow-y: auto;">
+                <div style="padding: 1.5rem; border-bottom: 1px solid var(--border-color);">
+                    <input type="text" class="form-input" placeholder="Buscar conversación..." style="margin: 0;">
+                </div>
+                <div style="padding: 1rem 1.5rem; border-left: 3px solid var(--primary); background: rgba(238, 115, 32, 0.1); cursor: pointer;">
+                    <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                        <strong style="font-size: 0.875rem;">María González</strong>
+                    </div>
+                    <div style="font-size: 0.75rem; color: var(--text-muted);">Necesito ayuda con mi reserva...</div>
+                </div>
+            </div>
+            <div class="card" style="display: flex; flex-direction: column; padding: 0;">
+                <div style="flex: 1; padding: 1.5rem; overflow-y: auto; display: flex; flex-direction: column; gap: 1rem;">
+                    <div style="background: var(--bg-tertiary); padding: 0.5rem 1rem; border-radius: 8px; text-align: center; font-size: 0.75rem; color: var(--text-muted);">
+                        Selecciona un chat para comenzar
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

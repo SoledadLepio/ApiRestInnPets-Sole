@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Python: módulo accounts.serializers</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="accounts.html" class="white">accounts</a>.serializers</strong></td>
+<td class="extra"><a href=".">índice</a><br><a href="file:c%3A%5Cusers%5Csolel%5Conedrive%5Cescritorio%5Capirestinnpets%5Caccounts%5Cserializers.py">c:\users\solel\onedrive\escritorio\apirestinnpets\accounts\serializers.py</a></td></tr></table>
+    <p></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Módulos</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="rest_framework.serializers.html">rest_framework.serializers</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor index-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Clases</strong></td></tr>
+    
+<tr><td class="decor index-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl>
+<dt class="heading-text"><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>(<a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>)
+</dt><dd>
+<dl>
+<dt class="heading-text"><a href="accounts.serializers.html#PetParentProfileSerializer">PetParentProfileSerializer</a>
+</dt><dt class="heading-text"><a href="accounts.serializers.html#ProviderProfileSerializer">ProviderProfileSerializer</a>
+</dt><dt class="heading-text"><a href="accounts.serializers.html#UserSerializer">UserSerializer</a>
+</dt><dt class="heading-text"><a href="accounts.serializers.html#UserSummarySerializer">UserSummarySerializer</a>
+</dt></dl>
+</dd>
+</dl>
+ <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="PetParentProfileSerializer">clase <strong>PetParentProfileSerializer</strong></a>(<a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#PetParentProfileSerializer">PetParentProfileSerializer</a>(*args,&nbsp;**kwargs)<br>
+&nbsp;<br>
+#&nbsp;1.&nbsp;Serializer&nbsp;para&nbsp;el&nbsp;Perfil&nbsp;de&nbsp;Dueño<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Orden de resolución de métodos:</dt>
+<dd><a href="accounts.serializers.html#PetParentProfileSerializer">PetParentProfileSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a></dd>
+<dd><a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a></dd>
+<dd><a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Datos y otros atributos definidos aquí:<br>
+<dl><dt><strong>Meta</strong> = &lt;class 'accounts.serializers.PetParentProfileSerializer.Meta'&gt;</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><a name="PetParentProfileSerializer-build_field"><strong>build_field</strong></a>(self, field_name, info, model_class, nested_depth)</dt><dd><span class="code">Retorna&nbsp;una&nbsp;tupla&nbsp;de&nbsp;(clase,&nbsp;kwargs)&nbsp;para&nbsp;construir&nbsp;un&nbsp;campo&nbsp;de&nbsp;serializer.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-build_nested_field"><strong>build_nested_field</strong></a>(self, field_name, relation_info, nested_depth)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;anidados&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-build_property_field"><strong>build_property_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;para&nbsp;métodos&nbsp;y&nbsp;propiedades&nbsp;del&nbsp;modelo.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-build_relational_field"><strong>build_relational_field</strong></a>(self, field_name, relation_info)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-build_standard_field"><strong>build_standard_field</strong></a>(self, field_name, model_field)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;de&nbsp;modelo&nbsp;regulares.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-build_unknown_field"><strong>build_unknown_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Lanza&nbsp;un&nbsp;error&nbsp;si&nbsp;hay&nbsp;campos&nbsp;desconocidos.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-build_url_field"><strong>build_url_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;que&nbsp;representa&nbsp;la&nbsp;propia&nbsp;URL&nbsp;del&nbsp;objeto.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-create"><strong>create</strong></a>(self, validated_data)</dt><dd><span class="code">Método&nbsp;estándar&nbsp;para&nbsp;crear&nbsp;una&nbsp;instancia.<br>
+Esencialmente&nbsp;hace:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return&nbsp;ExampleModel.objects.create(**validated_data)</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_default_field_names"><strong>get_default_field_names</strong></a>(self, declared_fields, model_info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;por&nbsp;defecto&nbsp;de&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;que&nbsp;se&nbsp;usarán&nbsp;si<br>
+la&nbsp;opción&nbsp;`Meta.fields`&nbsp;no&nbsp;está&nbsp;especificada.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_extra_kwargs"><strong>get_extra_kwargs</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;un&nbsp;diccionario&nbsp;mapeando&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;a&nbsp;argumentos<br>
+clave&nbsp;adicionales.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_field_names"><strong>get_field_names</strong></a>(self, declared_fields, info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;de&nbsp;todos&nbsp;los&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;que&nbsp;deben&nbsp;ser&nbsp;creados<br>
+al&nbsp;instanciar&nbsp;este&nbsp;serializador.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_fields"><strong>get_fields</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;diccionario&nbsp;de&nbsp;nombre_campo&nbsp;-&gt;&nbsp;instancia_campo&nbsp;que&nbsp;debe&nbsp;ser<br>
+usado&nbsp;para&nbsp;`self.fields`.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_unique_for_date_validators"><strong>get_unique_for_date_validators</strong></a>(self)</dt><dd><span class="code">Determina&nbsp;el&nbsp;conjunto&nbsp;de&nbsp;validadores&nbsp;por&nbsp;defecto&nbsp;para&nbsp;restricciones&nbsp;de&nbsp;fecha.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_unique_together_constraints"><strong>get_unique_together_constraints</strong></a>(self, model)</dt><dd><span class="code">Retorna&nbsp;un&nbsp;iterador&nbsp;de&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_unique_together_validators"><strong>get_unique_together_validators</strong></a>(self)</dt><dd><span class="code">Determina&nbsp;el&nbsp;conjunto&nbsp;de&nbsp;validadores&nbsp;para&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_uniqueness_extra_kwargs"><strong>get_uniqueness_extra_kwargs</strong></a>(self, field_names, declared_fields, extra_kwargs)</dt><dd><span class="code">Retorna&nbsp;opciones&nbsp;de&nbsp;campo&nbsp;adicionales&nbsp;necesarias&nbsp;para&nbsp;restricciones&nbsp;de&nbsp;unicidad.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_validators"><strong>get_validators</strong></a>(self)</dt><dd><span class="code">Determina&nbsp;el&nbsp;conjunto&nbsp;de&nbsp;validadores&nbsp;a&nbsp;usar&nbsp;al&nbsp;instanciar.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-include_extra_kwargs"><strong>include_extra_kwargs</strong></a>(self, kwargs, extra_kwargs)</dt><dd><span class="code">Incluye&nbsp;cualquier&nbsp;'extra_kwargs'&nbsp;para&nbsp;este&nbsp;campo.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-update"><strong>update</strong></a>(self, instance, validated_data)</dt><dd><span class="code">Actualiza&nbsp;y&nbsp;retorna&nbsp;una&nbsp;instancia&nbsp;existente&nbsp;con&nbsp;los&nbsp;datos&nbsp;validados.</span></dd></dl>
+
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><strong>serializer_choice_field</strong> = &lt;class 'rest_framework.fields.ChoiceField'&gt;</dl>
+
+<dl><dt><strong>serializer_field_mapping</strong> = {&lt;class 'django.db.models.fields.AutoField'&gt;: &lt;class 'rest_framework.fields.IntegerField'&gt;, ...}</dl>
+
+<dl><dt><strong>serializer_related_field</strong> = &lt;class 'rest_framework.relations.PrimaryKeyRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_related_to_field</strong> = &lt;class 'rest_framework.relations.SlugRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_url_field</strong> = &lt;class 'rest_framework.relations.HyperlinkedIdentityField'&gt;</dl>
+
+<dl><dt><strong>url_field_name</strong> = None</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><a name="PetParentProfileSerializer-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-__repr__"><strong>__repr__</strong></a>(self)</dt><dd><span class="code">Los&nbsp;campos&nbsp;se&nbsp;representan&nbsp;usando&nbsp;sus&nbsp;argumentos&nbsp;iniciales.</span></dd></dl>
+
+<strong>fields</strong> = &lt;django.utils.functional.cached_property object&gt;
+<dl><dt><a name="PetParentProfileSerializer-get_initial"><strong>get_initial</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;valor&nbsp;inicial&nbsp;a&nbsp;usar&nbsp;en&nbsp;formularios.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_value"><strong>get_value</strong></a>(self, dictionary)</dt><dd><span class="code">Dado&nbsp;el&nbsp;dato&nbsp;primitivo&nbsp;entrante,&nbsp;retorna&nbsp;el&nbsp;valor&nbsp;para&nbsp;este&nbsp;campo.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-run_validation"><strong>run_validation</strong></a>(self, data=&lt;class 'rest_framework.fields.empty'&gt;)</dt><dd><span class="code">Ejecuta&nbsp;la&nbsp;validación&nbsp;completa,&nbsp;incluyendo&nbsp;field&nbsp;y&nbsp;object&nbsp;level.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-run_validators"><strong>run_validators</strong></a>(self, value)</dt><dd><span class="code">Ejecuta&nbsp;validadores&nbsp;explícitos.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-set_value"><strong>set_value</strong></a>(self, dictionary, keys, value)</dt><dd><span class="code">Asigna&nbsp;un&nbsp;valor&nbsp;a&nbsp;un&nbsp;diccionario&nbsp;(posiblemente&nbsp;anidado).</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-to_internal_value"><strong>to_internal_value</strong></a>(self, data)</dt><dd><span class="code">Diccionario&nbsp;de&nbsp;valores&nbsp;nativos&nbsp;&lt;-&nbsp;Diccionario&nbsp;de&nbsp;datos&nbsp;primitivos&nbsp;(JSON).</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-to_representation"><strong>to_representation</strong></a>(self, instance)</dt><dd><span class="code">Instancia&nbsp;de&nbsp;objeto&nbsp;-&gt;&nbsp;Diccionario&nbsp;de&nbsp;datos&nbsp;primitivos&nbsp;(JSON).</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-validate"><strong>validate</strong></a>(self, attrs)</dt><dd><span class="code">Validación&nbsp;a&nbsp;nivel&nbsp;de&nbsp;objeto.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>data</strong></dt>
+</dl>
+<dl><dt><strong>errors</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>default_error_messages</strong> = {'invalid': 'Datos inválidos. Se esperaba un diccionario.'}</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="PetParentProfileSerializer-__init__"><strong>__init__</strong></a>(self, instance=None, data=&lt;class 'rest_framework.fields.empty'&gt;, **kwargs)</dt><dd><span class="code">Inicializa&nbsp;el&nbsp;serializador.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-is_valid"><strong>is_valid</strong></a>(self, *, raise_exception=False)</dt><dd><span class="code">Verifica&nbsp;si&nbsp;los&nbsp;datos&nbsp;son&nbsp;válidos.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-save"><strong>save</strong></a>(self, **kwargs)</dt><dd><span class="code">Guarda&nbsp;la&nbsp;instancia&nbsp;(llama&nbsp;a&nbsp;create()&nbsp;o&nbsp;update()).</span></dd></dl>
+
+<hr>
+Métodos estáticos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="PetParentProfileSerializer-__new__"><strong>__new__</strong></a>(cls, *args, **kwargs)</dt><dd><span class="code">Crea&nbsp;la&nbsp;instancia.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><strong>validated_data</strong></dt>
+</dl>
+<hr>
+Métodos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><a name="PetParentProfileSerializer-__deepcopy__"><strong>__deepcopy__</strong></a>(self, memo)</dt><dd><span class="code">Clona&nbsp;el&nbsp;campo.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-bind"><strong>bind</strong></a>(self, field_name, parent)</dt><dd><span class="code">Inicializa&nbsp;el&nbsp;nombre&nbsp;del&nbsp;campo&nbsp;y&nbsp;su&nbsp;padre.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-fail"><strong>fail</strong></a>(self, key, **kwargs)</dt><dd><span class="code">Lanza&nbsp;un&nbsp;error&nbsp;de&nbsp;validación.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_attribute"><strong>get_attribute</strong></a>(self, instance)</dt><dd><span class="code">Obtiene&nbsp;el&nbsp;valor&nbsp;del&nbsp;atributo&nbsp;desde&nbsp;la&nbsp;instancia.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-get_default"><strong>get_default</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;valor&nbsp;por&nbsp;defecto.</span></dd></dl>
+
+<dl><dt><a name="PetParentProfileSerializer-validate_empty_values"><strong>validate_empty_values</strong></a>(self, data)</dt><dd><span class="code">Valida&nbsp;valores&nbsp;vacíos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>context</strong></dt>
+<dd><span class="code">Retorna&nbsp;el&nbsp;contexto&nbsp;pasado&nbsp;al&nbsp;serializador&nbsp;raíz.</span></dd>
+</dl>
+<dl><dt><strong>root</strong></dt>
+<dd><span class="code">Retorna&nbsp;el&nbsp;serializador&nbsp;de&nbsp;nivel&nbsp;superior.</span></dd>
+</dl>
+<hr>
+Descriptores de datos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">diccionario&nbsp;de&nbsp;variables&nbsp;de&nbsp;instancia</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">lista&nbsp;de&nbsp;referencias&nbsp;débiles&nbsp;al&nbsp;objeto</span></dd>
+</dl>
+<dl><dt><strong>validators</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>default_empty_html</strong> = &lt;class 'rest_framework.fields.empty'&gt;</dl>
+
+<dl><dt><strong>default_validators</strong> = []</dl>
+
+<dl><dt><strong>initial</strong> = None</dl>
+
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="ProviderProfileSerializer">clase <strong>ProviderProfileSerializer</strong></a>(<a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#ProviderProfileSerializer">ProviderProfileSerializer</a>(*args,&nbsp;**kwargs)<br>
+&nbsp;<br>
+#&nbsp;2.&nbsp;Serializer&nbsp;para&nbsp;el&nbsp;Perfil&nbsp;de&nbsp;Proveedor<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Orden de resolución de métodos:</dt>
+<dd><a href="accounts.serializers.html#ProviderProfileSerializer">ProviderProfileSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a></dd>
+<dd><a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a></dd>
+<dd><a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Datos y otros atributos definidos aquí:<br>
+<dl><dt><strong>Meta</strong> = &lt;class 'accounts.serializers.ProviderProfileSerializer.Meta'&gt;</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><a name="ProviderProfileSerializer-build_field"><strong>build_field</strong></a>(self, field_name, info, model_class, nested_depth)</dt><dd><span class="code">Retorna&nbsp;una&nbsp;tupla&nbsp;de&nbsp;(clase,&nbsp;kwargs)&nbsp;para&nbsp;construir&nbsp;un&nbsp;campo&nbsp;de&nbsp;serializer.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-build_nested_field"><strong>build_nested_field</strong></a>(self, field_name, relation_info, nested_depth)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;anidados&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-build_property_field"><strong>build_property_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;para&nbsp;métodos&nbsp;y&nbsp;propiedades&nbsp;del&nbsp;modelo.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-build_relational_field"><strong>build_relational_field</strong></a>(self, field_name, relation_info)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-build_standard_field"><strong>build_standard_field</strong></a>(self, field_name, model_field)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;de&nbsp;modelo&nbsp;regulares.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-build_unknown_field"><strong>build_unknown_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Lanza&nbsp;un&nbsp;error&nbsp;si&nbsp;hay&nbsp;campos&nbsp;desconocidos.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-build_url_field"><strong>build_url_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;que&nbsp;representa&nbsp;la&nbsp;propia&nbsp;URL&nbsp;del&nbsp;objeto.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-create"><strong>create</strong></a>(self, validated_data)</dt><dd><span class="code">Crea&nbsp;una&nbsp;nueva&nbsp;instancia.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_default_field_names"><strong>get_default_field_names</strong></a>(self, declared_fields, model_info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;por&nbsp;defecto&nbsp;de&nbsp;nombres&nbsp;de&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_extra_kwargs"><strong>get_extra_kwargs</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;argumentos&nbsp;extra&nbsp;para&nbsp;los&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_field_names"><strong>get_field_names</strong></a>(self, declared_fields, info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;de&nbsp;todos&nbsp;los&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;a&nbsp;crear.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_fields"><strong>get_fields</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;diccionario&nbsp;de&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_unique_for_date_validators"><strong>get_unique_for_date_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores&nbsp;de&nbsp;fecha&nbsp;única.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_unique_together_constraints"><strong>get_unique_together_constraints</strong></a>(self, model)</dt><dd><span class="code">Obtiene&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_unique_together_validators"><strong>get_unique_together_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_uniqueness_extra_kwargs"><strong>get_uniqueness_extra_kwargs</strong></a>(self, field_names, declared_fields, extra_kwargs)</dt><dd><span class="code">Obtiene&nbsp;argumentos&nbsp;extra&nbsp;para&nbsp;unicidad.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_validators"><strong>get_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-include_extra_kwargs"><strong>include_extra_kwargs</strong></a>(self, kwargs, extra_kwargs)</dt><dd><span class="code">Incluye&nbsp;argumentos&nbsp;extra.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-update"><strong>update</strong></a>(self, instance, validated_data)</dt><dd><span class="code">Actualiza&nbsp;la&nbsp;instancia.</span></dd></dl>
+
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><strong>serializer_choice_field</strong> = &lt;class 'rest_framework.fields.ChoiceField'&gt;</dl>
+
+<dl><dt><strong>serializer_field_mapping</strong> = {&lt;class 'django.db.models.fields.AutoField'&gt;: &lt;class 'rest_framework.fields.IntegerField'&gt;, ...}</dl>
+
+<dl><dt><strong>serializer_related_field</strong> = &lt;class 'rest_framework.relations.PrimaryKeyRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_related_to_field</strong> = &lt;class 'rest_framework.relations.SlugRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_url_field</strong> = &lt;class 'rest_framework.relations.HyperlinkedIdentityField'&gt;</dl>
+
+<dl><dt><strong>url_field_name</strong> = None</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><a name="ProviderProfileSerializer-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-__repr__"><strong>__repr__</strong></a>(self)</dt><dd><span class="code">Representación&nbsp;del&nbsp;serializador.</span></dd></dl>
+
+<strong>fields</strong> = &lt;django.utils.functional.cached_property object&gt;
+<dl><dt><a name="ProviderProfileSerializer-get_initial"><strong>get_initial</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;inicial.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_value"><strong>get_value</strong></a>(self, dictionary)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;de&nbsp;entrada.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-run_validation"><strong>run_validation</strong></a>(self, data=&lt;class 'rest_framework.fields.empty'&gt;)</dt><dd><span class="code">Ejecuta&nbsp;validación.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-run_validators"><strong>run_validators</strong></a>(self, value)</dt><dd><span class="code">Ejecuta&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-set_value"><strong>set_value</strong></a>(self, dictionary, keys, value)</dt><dd><span class="code">Establece&nbsp;valor.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-to_internal_value"><strong>to_internal_value</strong></a>(self, data)</dt><dd><span class="code">Convierte&nbsp;a&nbsp;valores&nbsp;internos.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-to_representation"><strong>to_representation</strong></a>(self, instance)</dt><dd><span class="code">Convierte&nbsp;a&nbsp;representación&nbsp;(JSON).</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-validate"><strong>validate</strong></a>(self, attrs)</dt><dd><span class="code">Valida&nbsp;atributos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>data</strong></dt>
+</dl>
+<dl><dt><strong>errors</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>default_error_messages</strong> = {'invalid': 'Datos inválidos.'}</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="ProviderProfileSerializer-__init__"><strong>__init__</strong></a>(self, instance=None, data=&lt;class 'rest_framework.fields.empty'&gt;, **kwargs)</dt><dd><span class="code">Inicializa.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-is_valid"><strong>is_valid</strong></a>(self, *, raise_exception=False)</dt></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-save"><strong>save</strong></a>(self, **kwargs)</dt></dl>
+
+<hr>
+Métodos estáticos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="ProviderProfileSerializer-__new__"><strong>__new__</strong></a>(cls, *args, **kwargs)</dt><dd><span class="code">Crea&nbsp;nuevo.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><strong>validated_data</strong></dt>
+</dl>
+<hr>
+Métodos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><a name="ProviderProfileSerializer-__deepcopy__"><strong>__deepcopy__</strong></a>(self, memo)</dt><dd><span class="code">Copia&nbsp;profunda.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-bind"><strong>bind</strong></a>(self, field_name, parent)</dt><dd><span class="code">Vincula&nbsp;al&nbsp;padre.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-fail"><strong>fail</strong></a>(self, key, **kwargs)</dt><dd><span class="code">Falla&nbsp;con&nbsp;error.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_attribute"><strong>get_attribute</strong></a>(self, instance)</dt><dd><span class="code">Obtiene&nbsp;atributo.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-get_default"><strong>get_default</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;por&nbsp;defecto.</span></dd></dl>
+
+<dl><dt><a name="ProviderProfileSerializer-validate_empty_values"><strong>validate_empty_values</strong></a>(self, data)</dt><dd><span class="code">Valida&nbsp;vacíos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>context</strong></dt>
+<dd><span class="code">Contexto.</span></dd>
+</dl>
+<dl><dt><strong>root</strong></dt>
+<dd><span class="code">Raíz.</span></dd>
+</dl>
+<hr>
+Descriptores de datos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">Diccionario.</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">Referencia&nbsp;débil.</span></dd>
+</dl>
+<dl><dt><strong>validators</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>default_empty_html</strong> = &lt;class 'rest_framework.fields.empty'&gt;</dl>
+
+<dl><dt><strong>default_validators</strong> = []</dl>
+
+<dl><dt><strong>initial</strong> = None</dl>
+
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="UserSerializer">clase <strong>UserSerializer</strong></a>(<a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#UserSerializer">UserSerializer</a>(*args,&nbsp;**kwargs)<br>
+&nbsp;<br>
+#&nbsp;3.&nbsp;Serializer&nbsp;Principal&nbsp;de&nbsp;Usuario&nbsp;(Registro&nbsp;y&nbsp;Visualización&nbsp;Completa)<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Orden de resolución de métodos:</dt>
+<dd><a href="accounts.serializers.html#UserSerializer">UserSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a></dd>
+<dd><a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a></dd>
+<dd><a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Métodos definidos aquí:<br>
+<dl><dt><a name="UserSerializer-create"><strong>create</strong></a>(self, validated_data)</dt><dd><span class="code">Crea&nbsp;una&nbsp;nueva&nbsp;instancia&nbsp;de&nbsp;Usuario.</span></dd></dl>
+
+<hr>
+Datos y otros atributos definidos aquí:<br>
+<dl><dt><strong>Meta</strong> = &lt;class 'accounts.serializers.UserSerializer.Meta'&gt;</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><a name="UserSerializer-build_field"><strong>build_field</strong></a>(self, field_name, info, model_class, nested_depth)</dt><dd><span class="code">Retorna&nbsp;una&nbsp;tupla&nbsp;de&nbsp;(clase,&nbsp;kwargs)&nbsp;para&nbsp;construir&nbsp;un&nbsp;campo&nbsp;de&nbsp;serializer.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-build_nested_field"><strong>build_nested_field</strong></a>(self, field_name, relation_info, nested_depth)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;anidados&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-build_property_field"><strong>build_property_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;para&nbsp;métodos&nbsp;y&nbsp;propiedades&nbsp;del&nbsp;modelo.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-build_relational_field"><strong>build_relational_field</strong></a>(self, field_name, relation_info)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-build_standard_field"><strong>build_standard_field</strong></a>(self, field_name, model_field)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;de&nbsp;modelo&nbsp;regulares.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-build_unknown_field"><strong>build_unknown_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Lanza&nbsp;un&nbsp;error&nbsp;si&nbsp;hay&nbsp;campos&nbsp;desconocidos.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-build_url_field"><strong>build_url_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;que&nbsp;representa&nbsp;la&nbsp;propia&nbsp;URL&nbsp;del&nbsp;objeto.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_default_field_names"><strong>get_default_field_names</strong></a>(self, declared_fields, model_info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;por&nbsp;defecto&nbsp;de&nbsp;nombres&nbsp;de&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_extra_kwargs"><strong>get_extra_kwargs</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;argumentos&nbsp;extra&nbsp;para&nbsp;los&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_field_names"><strong>get_field_names</strong></a>(self, declared_fields, info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;de&nbsp;todos&nbsp;los&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;a&nbsp;crear.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_fields"><strong>get_fields</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;diccionario&nbsp;de&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_unique_for_date_validators"><strong>get_unique_for_date_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores&nbsp;de&nbsp;fecha&nbsp;única.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_unique_together_constraints"><strong>get_unique_together_constraints</strong></a>(self, model)</dt><dd><span class="code">Obtiene&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_unique_together_validators"><strong>get_unique_together_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_uniqueness_extra_kwargs"><strong>get_uniqueness_extra_kwargs</strong></a>(self, field_names, declared_fields, extra_kwargs)</dt><dd><span class="code">Obtiene&nbsp;argumentos&nbsp;extra&nbsp;para&nbsp;unicidad.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_validators"><strong>get_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-include_extra_kwargs"><strong>include_extra_kwargs</strong></a>(self, kwargs, extra_kwargs)</dt><dd><span class="code">Incluye&nbsp;argumentos&nbsp;extra.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-update"><strong>update</strong></a>(self, instance, validated_data)</dt><dd><span class="code">Actualiza&nbsp;la&nbsp;instancia.</span></dd></dl>
+
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><strong>serializer_choice_field</strong> = &lt;class 'rest_framework.fields.ChoiceField'&gt;</dl>
+
+<dl><dt><strong>serializer_field_mapping</strong> = {&lt;class 'django.db.models.fields.AutoField'&gt;: &lt;class 'rest_framework.fields.IntegerField'&gt;, ...}</dl>
+
+<dl><dt><strong>serializer_related_field</strong> = &lt;class 'rest_framework.relations.PrimaryKeyRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_related_to_field</strong> = &lt;class 'rest_framework.relations.SlugRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_url_field</strong> = &lt;class 'rest_framework.relations.HyperlinkedIdentityField'&gt;</dl>
+
+<dl><dt><strong>url_field_name</strong> = None</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><a name="UserSerializer-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt></dl>
+
+<dl><dt><a name="UserSerializer-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
+
+<dl><dt><a name="UserSerializer-__repr__"><strong>__repr__</strong></a>(self)</dt><dd><span class="code">Representación&nbsp;del&nbsp;serializador.</span></dd></dl>
+
+<strong>fields</strong> = &lt;django.utils.functional.cached_property object&gt;
+<dl><dt><a name="UserSerializer-get_initial"><strong>get_initial</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;inicial.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_value"><strong>get_value</strong></a>(self, dictionary)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;de&nbsp;entrada.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-run_validation"><strong>run_validation</strong></a>(self, data=&lt;class 'rest_framework.fields.empty'&gt;)</dt><dd><span class="code">Ejecuta&nbsp;validación.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-run_validators"><strong>run_validators</strong></a>(self, value)</dt><dd><span class="code">Ejecuta&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-set_value"><strong>set_value</strong></a>(self, dictionary, keys, value)</dt><dd><span class="code">Establece&nbsp;valor.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-to_internal_value"><strong>to_internal_value</strong></a>(self, data)</dt><dd><span class="code">Convierte&nbsp;a&nbsp;valores&nbsp;internos.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-to_representation"><strong>to_representation</strong></a>(self, instance)</dt><dd><span class="code">Convierte&nbsp;a&nbsp;representación&nbsp;(JSON).</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-validate"><strong>validate</strong></a>(self, attrs)</dt><dd><span class="code">Valida&nbsp;atributos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>data</strong></dt>
+</dl>
+<dl><dt><strong>errors</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>default_error_messages</strong> = {'invalid': 'Datos inválidos.'}</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="UserSerializer-__init__"><strong>__init__</strong></a>(self, instance=None, data=&lt;class 'rest_framework.fields.empty'&gt;, **kwargs)</dt><dd><span class="code">Inicializa.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-is_valid"><strong>is_valid</strong></a>(self, *, raise_exception=False)</dt></dl>
+
+<dl><dt><a name="UserSerializer-save"><strong>save</strong></a>(self, **kwargs)</dt></dl>
+
+<hr>
+Métodos estáticos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="UserSerializer-__new__"><strong>__new__</strong></a>(cls, *args, **kwargs)</dt><dd><span class="code">Crea&nbsp;nuevo.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><strong>validated_data</strong></dt>
+</dl>
+<hr>
+Métodos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><a name="UserSerializer-__deepcopy__"><strong>__deepcopy__</strong></a>(self, memo)</dt><dd><span class="code">Copia&nbsp;profunda.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-bind"><strong>bind</strong></a>(self, field_name, parent)</dt><dd><span class="code">Vincula&nbsp;al&nbsp;padre.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-fail"><strong>fail</strong></a>(self, key, **kwargs)</dt><dd><span class="code">Falla&nbsp;con&nbsp;error.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_attribute"><strong>get_attribute</strong></a>(self, instance)</dt><dd><span class="code">Obtiene&nbsp;atributo.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-get_default"><strong>get_default</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;por&nbsp;defecto.</span></dd></dl>
+
+<dl><dt><a name="UserSerializer-validate_empty_values"><strong>validate_empty_values</strong></a>(self, data)</dt><dd><span class="code">Valida&nbsp;vacíos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>context</strong></dt>
+<dd><span class="code">Contexto.</span></dd>
+</dl>
+<dl><dt><strong>root</strong></dt>
+<dd><span class="code">Raíz.</span></dd>
+</dl>
+<hr>
+Descriptores de datos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">Diccionario.</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">Referencia&nbsp;débil.</span></dd>
+</dl>
+<dl><dt><strong>validators</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>default_empty_html</strong> = &lt;class 'rest_framework.fields.empty'&gt;</dl>
+
+<dl><dt><strong>default_validators</strong> = []</dl>
+
+<dl><dt><strong>initial</strong> = None</dl>
+
+</td></tr></table> <p>
+<table class="section">
+<tr class="decor title-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><a name="UserSummarySerializer">clase <strong>UserSummarySerializer</strong></a>(<a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>)</td></tr>
+    
+<tr><td class="decor title-decor" rowspan=2><span class="code">&nbsp;&nbsp;&nbsp;</span></td>
+<td class="decor title-decor" colspan=2><span class="code"><a href="#UserSummarySerializer">UserSummarySerializer</a>(*args,&nbsp;**kwargs)<br>
+&nbsp;<br>
+Serializer&nbsp;ligero&nbsp;para&nbsp;mostrar&nbsp;autores&nbsp;de&nbsp;mensajes&nbsp;o&nbsp;proveedores.<br>
+Solo&nbsp;muestra&nbsp;nombre&nbsp;y&nbsp;foto,&nbsp;sin&nbsp;datos&nbsp;sensibles.<br>&nbsp;</span></td></tr>
+<tr><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt>Orden de resolución de métodos:</dt>
+<dd><a href="accounts.serializers.html#UserSummarySerializer">UserSummarySerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a></dd>
+<dd><a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a></dd>
+<dd><a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a></dd>
+<dd><a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a></dd>
+<dd><a href="builtins.html#object">builtins.object</a></dd>
+</dl>
+<hr>
+Datos y otros atributos definidos aquí:<br>
+<dl><dt><strong>Meta</strong> = &lt;class 'accounts.serializers.UserSummarySerializer.Meta'&gt;</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><a name="UserSummarySerializer-build_field"><strong>build_field</strong></a>(self, field_name, info, model_class, nested_depth)</dt><dd><span class="code">Retorna&nbsp;una&nbsp;tupla&nbsp;de&nbsp;(clase,&nbsp;kwargs)&nbsp;para&nbsp;construir&nbsp;un&nbsp;campo&nbsp;de&nbsp;serializer.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-build_nested_field"><strong>build_nested_field</strong></a>(self, field_name, relation_info, nested_depth)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;anidados&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-build_property_field"><strong>build_property_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;de&nbsp;solo&nbsp;lectura&nbsp;para&nbsp;métodos&nbsp;y&nbsp;propiedades&nbsp;del&nbsp;modelo.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-build_relational_field"><strong>build_relational_field</strong></a>(self, field_name, relation_info)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;para&nbsp;relaciones&nbsp;directas&nbsp;e&nbsp;inversas.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-build_standard_field"><strong>build_standard_field</strong></a>(self, field_name, model_field)</dt><dd><span class="code">Crea&nbsp;campos&nbsp;de&nbsp;modelo&nbsp;regulares.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-build_unknown_field"><strong>build_unknown_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Lanza&nbsp;un&nbsp;error&nbsp;si&nbsp;hay&nbsp;campos&nbsp;desconocidos.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-build_url_field"><strong>build_url_field</strong></a>(self, field_name, model_class)</dt><dd><span class="code">Crea&nbsp;un&nbsp;campo&nbsp;que&nbsp;representa&nbsp;la&nbsp;propia&nbsp;URL&nbsp;del&nbsp;objeto.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-create"><strong>create</strong></a>(self, validated_data)</dt><dd><span class="code">Crea&nbsp;una&nbsp;nueva&nbsp;instancia.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_default_field_names"><strong>get_default_field_names</strong></a>(self, declared_fields, model_info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;por&nbsp;defecto&nbsp;de&nbsp;nombres&nbsp;de&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_extra_kwargs"><strong>get_extra_kwargs</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;argumentos&nbsp;extra&nbsp;para&nbsp;los&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_field_names"><strong>get_field_names</strong></a>(self, declared_fields, info)</dt><dd><span class="code">Retorna&nbsp;la&nbsp;lista&nbsp;de&nbsp;todos&nbsp;los&nbsp;nombres&nbsp;de&nbsp;campos&nbsp;a&nbsp;crear.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_fields"><strong>get_fields</strong></a>(self)</dt><dd><span class="code">Retorna&nbsp;el&nbsp;diccionario&nbsp;de&nbsp;campos.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_unique_for_date_validators"><strong>get_unique_for_date_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores&nbsp;de&nbsp;fecha&nbsp;única.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_unique_together_constraints"><strong>get_unique_together_constraints</strong></a>(self, model)</dt><dd><span class="code">Obtiene&nbsp;restricciones&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_unique_together_validators"><strong>get_unique_together_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores&nbsp;unique_together.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_uniqueness_extra_kwargs"><strong>get_uniqueness_extra_kwargs</strong></a>(self, field_names, declared_fields, extra_kwargs)</dt><dd><span class="code">Obtiene&nbsp;argumentos&nbsp;extra&nbsp;para&nbsp;unicidad.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_validators"><strong>get_validators</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-include_extra_kwargs"><strong>include_extra_kwargs</strong></a>(self, kwargs, extra_kwargs)</dt><dd><span class="code">Incluye&nbsp;argumentos&nbsp;extra.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-update"><strong>update</strong></a>(self, instance, validated_data)</dt><dd><span class="code">Actualiza&nbsp;la&nbsp;instancia.</span></dd></dl>
+
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#ModelSerializer">rest_framework.serializers.ModelSerializer</a>:<br>
+<dl><dt><strong>serializer_choice_field</strong> = &lt;class 'rest_framework.fields.ChoiceField'&gt;</dl>
+
+<dl><dt><strong>serializer_field_mapping</strong> = {&lt;class 'django.db.models.fields.AutoField'&gt;: &lt;class 'rest_framework.fields.IntegerField'&gt;, ...}</dl>
+
+<dl><dt><strong>serializer_related_field</strong> = &lt;class 'rest_framework.relations.PrimaryKeyRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_related_to_field</strong> = &lt;class 'rest_framework.relations.SlugRelatedField'&gt;</dl>
+
+<dl><dt><strong>serializer_url_field</strong> = &lt;class 'rest_framework.relations.HyperlinkedIdentityField'&gt;</dl>
+
+<dl><dt><strong>url_field_name</strong> = None</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><a name="UserSummarySerializer-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt></dl>
+
+<dl><dt><a name="UserSummarySerializer-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
+
+<dl><dt><a name="UserSummarySerializer-__repr__"><strong>__repr__</strong></a>(self)</dt><dd><span class="code">Representación&nbsp;del&nbsp;serializador.</span></dd></dl>
+
+<strong>fields</strong> = &lt;django.utils.functional.cached_property object&gt;
+<dl><dt><a name="UserSummarySerializer-get_initial"><strong>get_initial</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;inicial.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_value"><strong>get_value</strong></a>(self, dictionary)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;de&nbsp;entrada.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-run_validation"><strong>run_validation</strong></a>(self, data=&lt;class 'rest_framework.fields.empty'&gt;)</dt><dd><span class="code">Ejecuta&nbsp;validación.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-run_validators"><strong>run_validators</strong></a>(self, value)</dt><dd><span class="code">Ejecuta&nbsp;validadores.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-set_value"><strong>set_value</strong></a>(self, dictionary, keys, value)</dt><dd><span class="code">Establece&nbsp;valor.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-to_internal_value"><strong>to_internal_value</strong></a>(self, data)</dt><dd><span class="code">Convierte&nbsp;a&nbsp;valores&nbsp;internos.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-to_representation"><strong>to_representation</strong></a>(self, instance)</dt><dd><span class="code">Convierte&nbsp;a&nbsp;representación&nbsp;(JSON).</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-validate"><strong>validate</strong></a>(self, attrs)</dt><dd><span class="code">Valida&nbsp;atributos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>data</strong></dt>
+</dl>
+<dl><dt><strong>errors</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.serializers.html#Serializer">rest_framework.serializers.Serializer</a>:<br>
+<dl><dt><strong>default_error_messages</strong> = {'invalid': 'Datos inválidos.'}</dl>
+
+<hr>
+Métodos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="UserSummarySerializer-__init__"><strong>__init__</strong></a>(self, instance=None, data=&lt;class 'rest_framework.fields.empty'&gt;, **kwargs)</dt><dd><span class="code">Inicializa.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-is_valid"><strong>is_valid</strong></a>(self, *, raise_exception=False)</dt></dl>
+
+<dl><dt><a name="UserSummarySerializer-save"><strong>save</strong></a>(self, **kwargs)</dt></dl>
+
+<hr>
+Métodos estáticos heredados de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><a name="UserSummarySerializer-__new__"><strong>__new__</strong></a>(cls, *args, **kwargs)</dt><dd><span class="code">Crea&nbsp;nuevo.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.serializers.html#BaseSerializer">rest_framework.serializers.BaseSerializer</a>:<br>
+<dl><dt><strong>validated_data</strong></dt>
+</dl>
+<hr>
+Métodos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><a name="UserSummarySerializer-__deepcopy__"><strong>__deepcopy__</strong></a>(self, memo)</dt><dd><span class="code">Copia&nbsp;profunda.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-bind"><strong>bind</strong></a>(self, field_name, parent)</dt><dd><span class="code">Vincula&nbsp;al&nbsp;padre.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-fail"><strong>fail</strong></a>(self, key, **kwargs)</dt><dd><span class="code">Falla&nbsp;con&nbsp;error.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_attribute"><strong>get_attribute</strong></a>(self, instance)</dt><dd><span class="code">Obtiene&nbsp;atributo.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-get_default"><strong>get_default</strong></a>(self)</dt><dd><span class="code">Obtiene&nbsp;valor&nbsp;por&nbsp;defecto.</span></dd></dl>
+
+<dl><dt><a name="UserSummarySerializer-validate_empty_values"><strong>validate_empty_values</strong></a>(self, data)</dt><dd><span class="code">Valida&nbsp;vacíos.</span></dd></dl>
+
+<hr>
+Propiedades de solo lectura heredadas de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>context</strong></dt>
+<dd><span class="code">Contexto.</span></dd>
+</dl>
+<dl><dt><strong>root</strong></dt>
+<dd><span class="code">Raíz.</span></dd>
+</dl>
+<hr>
+Descriptores de datos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>__dict__</strong></dt>
+<dd><span class="code">Diccionario.</span></dd>
+</dl>
+<dl><dt><strong>__weakref__</strong></dt>
+<dd><span class="code">Referencia&nbsp;débil.</span></dd>
+</dl>
+<dl><dt><strong>validators</strong></dt>
+</dl>
+<hr>
+Datos y otros atributos heredados de <a href="rest_framework.fields.html#Field">rest_framework.fields.Field</a>:<br>
+<dl><dt><strong>default_empty_html</strong> = &lt;class 'rest_framework.fields.empty'&gt;</dl>
+
+<dl><dt><strong>default_validators</strong> = []</dl>
+
+<dl><dt><strong>initial</strong> = None</dl>
+
+</td></tr></table></td></tr></table>
+</body></html>

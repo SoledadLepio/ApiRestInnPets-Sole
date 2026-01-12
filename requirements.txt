@@ -1,0 +1,15 @@
+# Framework Principal
+Django>=5.0
+
+# API REST
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+django-filter
+
+# Base de Datos (MySQL)
+pymysql
+cryptography
+
+# Utilidades
+requests

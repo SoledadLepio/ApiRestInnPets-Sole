@@ -1,0 +1,25 @@
+<div class="topbar">
+    <div class="topbar-left">
+        <div class="search-box">
+            <span>🔍</span>
+            <input type="text" placeholder="Buscar usuarios, servicios, reservas...">
+        </div>
+    </div>
+
+    <div class="topbar-right">
+        <div class="topbar-icon-btn">
+            <span>🔔</span>
+            <div class="notification-dot"></div>
+        </div>
+        <div class="topbar-icon-btn">
+            <span>📧</span>
+        </div>
+        <div class="user-profile">
+            <div class="user-avatar">{{ request.user.first_name|first }}{{ request.user.last_name|first }}</div>
+            <div class="user-info">
+                <div class="user-name">{{ request.user.first_name }} {{ request.user.last_name }}</div>
+                <div class="user-role">Administrador</div>
+            </div>
+        </div>
+    </div>
+</div>
